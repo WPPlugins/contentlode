@@ -1,0 +1,63 @@
+<p>Start with the version, screen, exact sanitized message, time of the error and whether you were making a paid request. Check Activity, API usage, WordPress Site Health and the provider dashboard. If the issue involves live SEO, check the actual HTML and cache state.</p>
+<table>
+<thead>
+<tr>
+  <th>Symptom</th>
+  <th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ContentLode menu missing</td>
+  <td>Plugin active, manage_options permission</td>
+</tr>
+<tr>
+  <td>Fields overlap or sidebar feels cramped</td>
+  <td>Latest version, browser zoom, hard refresh, admin asset cache</td>
+</tr>
+<tr>
+  <td>AI route unavailable</td>
+  <td>Credential saved, route selected, supported model and provider permissions</td>
+</tr>
+<tr>
+  <td>HTTP 401/403</td>
+  <td>Provider authentication or authorization; Google scope/property; gateway key/scope</td>
+</tr>
+<tr>
+  <td>HTTP 429</td>
+  <td>Provider quota, rate limit or host load; wait according to provider policy</td>
+</tr>
+<tr>
+  <td>Budget reached</td>
+  <td>Daily/monthly estimates, request limits, image limits, generation pause</td>
+</tr>
+<tr>
+  <td>Draft not visible</td>
+  <td>WordPress Drafts, Activity, source slug, provider response and ledger</td>
+</tr>
+<tr>
+  <td>Image job uncertain</td>
+  <td>Remote request ID, Media Library, provider billing and WP-Cron</td>
+</tr>
+<tr>
+  <td>Google report empty</td>
+  <td>Property, hostname, scopes, date window and provider response</td>
+</tr>
+<tr>
+  <td>Turnkey Solution empty</td>
+  <td>Required saved report missing, old, mismatched or no qualifying rows</td>
+</tr>
+<tr>
+  <td>Native SEO not active</td>
+  <td>Integration mode, known plugin conflict, theme hooks or cache</td>
+</tr>
+<tr>
+  <td>Crawler stuck</td>
+  <td>WP-Cron, host connectivity, robots and crawl lock</td>
+</tr>
+</tbody>
+</table>
+<h3>Never blindly retry paid work</h3>
+<p>A timeout can mean the provider accepted the request. A draft or attachment may already exist. Inspect actual outputs and billing first. Only reset a stale generation lock after 20 minutes if no worker is active; crawler reset has its own ten-minute threshold. A provider error does not automatically justify increasing all budgets.</p>
+<h3>Support handoff</h3>
+<p>Share the plugin version, WordPress/PHP version, screen, sanitized error and reproducible steps. Include a screenshot with keys, tokens, email addresses, sensitive queries and private business data redacted. Never send credentials, database dumps or full private content by default. Use a staging copy for reproducible tests.</p>

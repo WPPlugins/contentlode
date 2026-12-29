@@ -1,0 +1,13 @@
+<p>Technical site scan requests the site's own public HTML, not a JavaScript-rendering browser. It is a bounded same-origin crawler and never makes paid AI calls. It does not change pages or SEO settings.</p>
+<h3>Run a scan</h3>
+<ol>
+<li>Confirm the site has an accessible HTTPS public URL. Keep staging privacy restrictions intact; do not disable a login wall for this feature.</li>
+<li>Open Technical site scan and choose a URL budget between 25 and 300. Start at 25 on shared hosting.</li>
+<li>Start a new crawl. WP-Cron processes one step at a time, normally at least 30 seconds apart. Refresh to see progress or use Process one step now sparingly.</li>
+<li>Inspect the sitemap report, HTTP responses, titles, descriptions, headings, canonical/robots directives, schema syntax, links and image ALT attributes. Export CSV before starting another crawl if you need the detailed results.</li>
+<li>Pause/resume when necessary. HTTP 429 pauses the crawler; investigate server load and retry policy before resuming. A new scan replaces the detailed report; ten completed summaries remain.</li>
+</ol>
+<h3>Scope</h3>
+<p>The crawler excludes external destinations, query-string URLs and JavaScript-generated content. It uses bounded requests, up to 1 MB response size, 8-second timeout, 15 sitemap files and 100 internal links captured per page. Robots restrictions and same-origin safeguards apply. A partial scan cannot prove that a site is healthy or that a page is an orphan. A flagged URL may be expected to redirect or return a particular status.</p>
+<h3>Troubleshooting</h3>
+<p>If the scan stalls, verify WordPress cron and the host's HTTP connectivity. Inspect the status and use the documented stale crawler lock reset after ten minutes only if a worker truly stopped. Do not repeatedly click manual processing. Validate important findings in a browser and Search Console before applying any fix.</p>

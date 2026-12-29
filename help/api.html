@@ -1,0 +1,50 @@
+<p>Base: <code>https://YOUR-SITE/wp-json/contentlode/v1/</code>. Send <code>X-ContentLode-Key</code> on every request over HTTPS. Use JSON for POST. Default page 1 and limit 25; maximum page 100 and limit 50. Actual routes and key scopes must match the WordPress installation.</p>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Route</th>
+  <th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>GET</td>
+  <td>status</td>
+  <td>status</td>
+</tr>
+<tr>
+  <td>GET</td>
+  <td>inventory</td>
+  <td>inventory</td>
+</tr>
+<tr>
+  <td>GET</td>
+  <td>reports/{kind}</td>
+  <td>reports</td>
+</tr>
+<tr>
+  <td>GET</td>
+  <td>growth</td>
+  <td>growth</td>
+</tr>
+<tr>
+  <td>GET</td>
+  <td>briefs</td>
+  <td>briefs</td>
+</tr>
+<tr>
+  <td>POST</td>
+  <td>briefs</td>
+  <td>briefs</td>
+</tr>
+</tbody>
+</table>
+<p>Report kinds: totals, pages, previous, queries, pairs, ga4, competitors, competitor (requires report_id), crawl. Reports are cached samples, not live refresh requests.</p>
+<pre><code class="language-sh">curl --fail-with-body -H &quot;X-ContentLode-Key: $CONTENTLODE_AGENT_KEY&quot; 'https://YOUR-SITE/wp-json/contentlode/v1/status'
+</code></pre>
+<p>Example proposal body:</p>
+<pre><code class="language-json">{&quot;request_id&quot;:&quot;ruth-site-0001&quot;,&quot;topic&quot;:&quot;How to choose an EV charger&quot;,&quot;keyword&quot;:&quot;EV charger installation&quot;,&quot;brief&quot;:&quot;Use verified service details and explain the decision factors.&quot;,&quot;kind&quot;:&quot;post&quot;,&quot;words&quot;:1200,&quot;source_post&quot;:0}
+</code></pre>
+<p>Request ID: 8–80 ASCII letters, digits, underscores or hyphens. Identical replay per key returns 200; a first submission returns 201; conflicting replay returns 409. Reuse the same ID and normalized payload after uncertain submission. Max 10 new submissions per key per rolling 24h, 250 retained inbox entries. Key rotation changes the idempotency namespace. The administrator reviews the inbox and opens the draft form; submitting a brief does not generate a draft.</p>
+<p>The separately distributed local MCP bridge uses Python 3.9+ and stdio, with a legacy initialization protocol. Set canonical REST base and scoped secret in the client environment. Use a compatible local client and inspect its configuration instructions. It is not a remote HTTP MCP server, OAuth service or verified Dots/Duet/Grok Bots connector. See the separate bridge README for exact configuration. Do not expose a local bridge directly to the internet.</p>

@@ -1,0 +1,54 @@
+<p>A technical report is a collection of observations, not a list of mandatory automatic changes. Prioritize the user's experience and intended search visibility.</p>
+<table>
+<thead>
+<tr>
+  <th>Finding</th>
+  <th>Verify first</th>
+  <th>Typical next action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>404 linked from a live page</td>
+  <td>Does the destination still exist or have a replacement?</td>
+  <td>Correct the source link or add an appropriate redirect</td>
+</tr>
+<tr>
+  <td>500/503</td>
+  <td>Is the failure reproducible?</td>
+  <td>Review host/PHP errors before editing SEO</td>
+</tr>
+<tr>
+  <td>403</td>
+  <td>Is access intentionally restricted?</td>
+  <td>Keep protections; resolve unintended blocks with host</td>
+</tr>
+<tr>
+  <td>Redirect chain</td>
+  <td>What is the final preferred URL?</td>
+  <td>Update internal links directly and simplify rules</td>
+</tr>
+<tr>
+  <td>Noindex or canonical conflict</td>
+  <td>Is exclusion or preferred URL intentional?</td>
+  <td>Correct only unintended directives</td>
+</tr>
+<tr>
+  <td>Duplicate title/description</td>
+  <td>Do pages serve distinct intents?</td>
+  <td>Write useful distinct metadata or review overlap</td>
+</tr>
+<tr>
+  <td>Missing H1 or ALT</td>
+  <td>Does template/context supply the meaning?</td>
+  <td>Improve semantic structure or meaningful ALT</td>
+</tr>
+<tr>
+  <td>Invalid JSON-LD</td>
+  <td>Which component outputs it?</td>
+  <td>Fix source syntax and verify markup</td>
+</tr>
+</tbody>
+</table>
+<h3>Fix workflow</h3>
+<p>Record the affected URL, source of evidence and intended behavior. Make a small change on staging, inspect rendered output, and rerun the relevant check. For redirects and indexing changes, maintain a rollback plan. Do not automatically redirect every 404 to the homepage or remove intentional noindex directives. Confirm the page remains usable. A 300-URL sample may miss other pages, and the stored-content audit can miss template-generated information.</p>

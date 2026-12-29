@@ -1,0 +1,13 @@
+<p>Use your own Google Cloud OAuth configuration. ContentLode asks for read-only Search Console and Analytics permissions, not permission to modify your Google properties.</p>
+<h3>Google Cloud preparation</h3>
+<ol>
+<li>Open <a href="https://console.cloud.google.com/">https://console.cloud.google.com/</a> and choose or create a project you control.</li>
+<li>Enable the Google Search Console API and Google Analytics Data API (not just the Admin API).</li>
+<li>Configure OAuth consent/audience. If using an external testing app, add your Google account as a test user. Testing refresh tokens may expire; commercial OAuth verification may be required.</li>
+<li>Create a Web application OAuth client. Copy the exact HTTPS callback URI displayed in ContentLode → Google connections into Authorized redirect URIs. Match domain, path and query string exactly.</li>
+<li>Save the client ID and secret in ContentLode. Keep the secret out of screenshots and chat.</li>
+</ol>
+<h3>Property setup</h3>
+<p>Enter the exact Search Console property (for example <code>sc-domain:example.com</code> or <code>https://example.com/</code> for an accessible URL-prefix property). Enter the numeric GA4 property ID, not the G- measurement ID, and exact hostname. Choose a 7, 28 or 90-day window. Authorize with an account that can read the properties. If needed, list accessible Search Console properties and copy the correct one. GA4 property discovery is not provided.</p>
+<h3>Test and troubleshoot</h3>
+<p>In Search performance, refresh each desired report separately. A successful report validates that specific permission. Redirect mismatch usually means the registered URI differs; access denial may mean a test-user, account, scope or property problem. Changing credentials/property/date range clears incompatible cached reports. Local disconnect clears local tokens/data; Google revocation is separate and may affect grants for the same client. Use Google account controls when appropriate. These reads do not spend AI credits; Google quotas and terms apply.</p>

@@ -1,0 +1,41 @@
+<p>The Agent gateway is available through Expert or All tools. It is a scoped HTTPS REST API, not a WordPress administrator login. It is disabled by default. The local MCP bridge is separate software. A hosted remote MCP connector for Dots, Grok Bots and Claude Duet is not available in this release.</p>
+<h3>Set up a key</h3>
+<ol>
+<li>Confirm the canonical HTTPS REST base URL displayed by the plugin. Make sure the host forwards <code>X-ContentLode-Key</code> safely.</li>
+<li>Exclude the gateway namespace and equivalent rest_route requests from CDN/page caches. Set edge read-rate limits and redact credentials from logs.</li>
+<li>Create a separate expiring key for the agent, using only required scopes. Copy the secret once into the agent's protected secret store. Never place it in a URL, prompt or support ticket.</li>
+<li>Enable the gateway after confirming data-sharing authority. Test unauthorized, wrong-scope, revoked and cross-agent requests before adding confidential reports.</li>
+<li>Start with status and inventory. Grant reports/growth only to authorized agents; briefs scope allows submitting proposals for manual review, not paid execution.</li>
+</ol>
+<h3>Scope reference</h3>
+<table>
+<thead>
+<tr>
+  <th>Scope</th>
+  <th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>status</td>
+  <td>Version, site status and estimated budget information</td>
+</tr>
+<tr>
+  <td>inventory</td>
+  <td>Sampled published non-password-protected posts/pages</td>
+</tr>
+<tr>
+  <td>reports</td>
+  <td>Saved Google, competitor and crawl data</td>
+</tr>
+<tr>
+  <td>growth</td>
+  <td>Saved growth task summaries</td>
+</tr>
+<tr>
+  <td>briefs</td>
+  <td>Own submissions and new editorial proposals</td>
+</tr>
+</tbody>
+</table>
+<p>Keys expire in 1–90 days, with up to 50 retained keys. Revoke compromised keys immediately. The plugin cannot detect every membership restriction, so audit the inventory on restricted sites. Gateway disable/revocation does not recall already disclosed data or stop in-flight requests. Agents cannot publish, delete, change settings or spend API credits through this gateway.</p>

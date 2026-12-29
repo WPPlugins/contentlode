@@ -1,0 +1,14 @@
+<p>Do not uninstall your existing SEO plugin simply because ContentLode is installed. Migration preserves supported source metadata; it does not reproduce every feature of a third-party SEO plugin.</p>
+<h3>Staging migration checklist</h3>
+<ol>
+<li>Back up files and database. Clone the site to a safe staging environment.</li>
+<li>Open SEO settings &amp; migration. Choose the current SEO plugin and run the preview for batch 1. Each batch covers up to 100 posts/pages.</li>
+<li>Review the candidate counts, enable Apply import and process all batches. Existing nonempty destination fields are protected; source values are not deleted.</li>
+<li>Compare native and source metadata: titles, descriptions, keywords, canonical URLs, supported robots flags and social fields. Dynamic title placeholders are skipped, not expanded.</li>
+<li>Manually recreate global rules, template titles, archives, redirect databases, sitemap configuration, custom schema, taxonomy and custom-post-type settings where needed.</li>
+<li>On staging only, deactivate the previous SEO plugin, then enable standalone mode with the acknowledgement. Clear caches and inspect actual HTML, robots.txt, XML sitemap and redirects.</li>
+<li>Verify protected/noindex content, representative pages, analytics and Search Console configuration before a production change.</li>
+</ol>
+<p>AIOSEO migration is not supported by this version. Existing redirects and advanced schema are not imported from any of these plugins. If a crucial feature is missing, remain in Integration mode.</p>
+<h3>Roll back</h3>
+<p>Switch ContentLode back to Integration mode, reactivate the previous SEO plugin and clear cache. Source metadata remains, but newly generated native fields do not automatically sync back. Restore backups if necessary. Verify output again; never assume a database import alone proves a successful migration.</p>

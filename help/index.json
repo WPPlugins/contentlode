@@ -1,0 +1,446 @@
+[
+  {
+    "slug": "start",
+    "category": "Start here",
+    "level": "Start",
+    "tabs": [
+      "dashboard",
+      "setup"
+    ],
+    "title": "Your first 20 minutes with ContentLode",
+    "text": "ContentLode is a WordPress SEO and content platform. You can start without buying AI credits, connect your own AI provider when you are ready, and keep control of what gets published. This guide is for the V0.13.8 staging candidate, based on the V0.13.4 engine. It does not promise rankings, traffic or sales. Start with a safe setup Back up the site files and database. Use staging for first-time configuration and SEO migration. Open ContentLode → Home . Choose Starter if you are unfamiliar with SEO. Select Do It For Me . Let the optional free scan inspect your existing public content, then confirm the business information. Choose a goal and budget. Select $0 if you only want free local analysis. Review the proposed plan and explicitly approve it. This saves your profile and estimated budget, not changes to live pages. Open Turnkey Solutions → Website Health & Optimization / Check my website . Review the first few findings. Missing custom metadata does not necessarily mean missing live metadata. If you want AI writing, connect one provider, set limits and test one draft. Otherwise continue using the free tools. What success looks like You have a correct business profile, a spending allowance you understand and a short list of actions relevant to your business. You do not need to connect every provider, configure Google, enable native SEO or switch on automation to use the plugin. What to do next If you already use an SEO plugin, keep it enabled while learning ContentLode. Connect Search Console when you want performance data. Start with one real business goal rather than generating dozens of pages. Review every claim, image and link before publication. Free versus paid Local inspection, the free concierge, saved-report analysis and native SEO controls do not call a paid AI model. New keyword or competitor research, AI writing, AI metadata, image generation and AI vision can incur provider charges. A local report can still depend on data that cost money to acquire earlier. Google and stock-photo providers have their own quotas and terms."
+  },
+  {
+    "slug": "install",
+    "category": "Start here",
+    "level": "Start",
+    "tabs": [
+      "setup"
+    ],
+    "title": "Install, update and roll back safely",
+    "text": "Before you install ContentLode requires WordPress 7.0+ and PHP 7.4+. Direct encrypted credentials require OpenSSL; the crawler and media features depend on the host's available PHP/WordPress functionality. A declared minimum is not a certification of every hosting configuration. Use HTTPS and a current supported PHP version. Back up files and database, and confirm that you have a working restoration process. Install or upgrade In WordPress, go to Plugins → Add New → Upload Plugin . Select the ContentLode plugin ZIP, not the marketing theme or the Command application ZIP. Click Install Now; if prompted, replace the current version with the uploaded one. Activate if needed. Open ContentLode and confirm the displayed version. Check your existing provider settings, SEO mode, drafts, queues and reports. Hard-refresh the browser if the admin layout still looks old. Clear admin asset caching if applicable. Replacing the plugin preserves its existing option names. Do not delete the plugin or its database records as part of a normal upgrade. Existing schedules may remain enabled: pause them explicitly during testing. Test before going live Verify the experience selector, onboarding, help pages, one free website check and one draft if authorized. Test each enabled integration independently. If standalone SEO is active, compare rendered title, description, canonical, robots, sitemap and social tags before and after the upgrade. Rollback If an upgrade fails, pause jobs where possible and restore the previous trusted ZIP or site backup. Check whether a paid request is already in flight before retrying. Restoring files alone cannot reverse database changes or provider charges. If WordPress admin is inaccessible, use the host's file manager or recovery process to deactivate the plugin, then restore safely. Never delete an entire plugins directory."
+  },
+  {
+    "slug": "experience",
+    "category": "Start here",
+    "level": "Start",
+    "tabs": [
+      "dashboard",
+      "tools"
+    ],
+    "title": "Choose your experience and find any tool",
+    "text": "Starter is the default for an administrator who has not chosen a preference. Guided introduces more research and creation tools; Pro exposes the full marketing workflow; Expert exposes the agent gateway and all advanced controls. Switch levels Use the Experience selector at the top of ContentLode, select Starter, Guided, Pro or Expert and click Switch. The preference belongs to your WordPress user. It changes navigation only, not your site profile, permissions, provider credentials, spending, SEO mode or schedules. Every tool remains accessible from All tools , even if it is not in the current sidebar. Where to go Home shows readiness and recommended next steps. Getting started contains the setup sequence. Turnkey Solutions provides outcome-based actions. Create contains the writing, image and draft queue screens. Grow contains keyword, competitor, strategy and growth tools. Optimize includes search metadata, native SEO and the technical crawler. Measure shows saved reports and API usage. Configure manages connections, limits, brand settings and agent access. Getting unstuck If a guide mentions a screen you cannot see, open All tools or switch to Expert. Help Center is available in every mode. If you do not see ContentLode in the WordPress sidebar, confirm the plugin is active and that your account has administrator-level manage_options capability. Changing the experience is not a way to grant a non-administrator access."
+  },
+  {
+    "slug": "onboarding",
+    "category": "Start here",
+    "level": "Start",
+    "tabs": [
+      "setup",
+      "magic"
+    ],
+    "title": "Do It For Me: smart website onboarding",
+    "text": "The conversational modal helps you confirm information rather than start from a blank form. Starter users without a saved profile may see it automatically once per browser/site/user. You can close it and reopen it from Home, Getting started or Turnkey Solutions. How the quick scan works The free scan reads the site name, tagline, stored static homepage or About excerpts, up to 30 published public pages and saved competitor research for the current domain. It can suggest business or audience information and previously researched competitors. The scan makes no external HTTP or AI request, does not execute shortcodes, and does not overwrite answers already supplied. A custom theme, ACF fields or a page builder may keep important information outside stored content. Correct the suggestions rather than assuming the scan knows everything. The five questions Describe your actual products or services, including important distinctions. Describe your customers and where you genuinely serve them. Supply competitors if known; this is optional. No new competitors are discovered by this scan. Choose the main goal: inquiries, traffic, local visibility, helpful content or site health. Choose a monthly estimated AI allowance from $0 to $1,000. Select the free starter plan. Optional AI personalization is a separate action, with a single paid attempt per preview if the selected route and budget allow. Review before approving. The business, audience and goal become context for future drafts; competitors and optional strategy are stored locally, not automatically inserted into every prompt. What approval changes Approval saves a shared site profile and changes the monthly allowance. The daily allowance is reduced if necessary, never raised by the wizard. It does not change SEO mode, enable schedules, publish, repair pages or configure credentials. A preview expires after 30 minutes; if another administrator changed the profile or budget, rebuild it. $0 blocks paid operations using the ledger. An optional AI call can already have incurred a charge before you save the profile."
+  },
+  {
+    "slug": "assistant",
+    "category": "Start here",
+    "level": "Start",
+    "tabs": [
+      "magic"
+    ],
+    "title": "Ask ContentLode Copilot: your always-available guide",
+    "text": "The floating Ask ContentLode Copilot button appears on ContentLode admin screens. It is not a visitor-facing chat widget. Ask a question such as “What should I write about next?” or “How do I connect Google?” Free guidance Open the assistant, select a suggested question or type your own. It uses rule-based routing, setup readiness, estimated budget information and a bounded sample of public WordPress pages. It recommends a tool and explains what to do next. It does not refresh analytics, discover live rankings or diagnose the entire website. Optional AI advice If a supported writing route is configured and paid generation is allowed, review the displayed estimated allowance and click the separate AI advice action. The provider receives your question, approved business/audience/goal, sampled page titles and local guidance. Do not enter API keys, private customer details or confidential business information. The feature does not include credentials, full page bodies or raw analytics reports in its prompt. An AI quote expires in 15 minutes and permits one attempt; a new preview replaces the old quote. Limits and next steps The assistant recommends and links to tools; it cannot autonomously execute them, edit settings or publish content. Each question is independent, with visible conversation history only on the current browser page. If the response is too general, use a specific Turnkey Solution or provide the relevant public context. If AI advice is unavailable, check your route, generation pause and daily/monthly limits. Free guidance remains available. Do not confuse a suggested action with an executed action."
+  },
+  {
+    "slug": "beans",
+    "category": "Turnkey Solutions",
+    "level": "Start",
+    "tabs": [
+      "magic"
+    ],
+    "title": "The complete Turnkey Solutions guide",
+    "text": "Choose an outcome rather than an SEO setting. Each Bean describes the action and whether it may require paid credits. For free report-based Beans, the saved data must already exist; running new research can cost money. Bean What it does Prerequisite / output Website Health & Optimization Checks up to 50 recent public posts/pages for basic issues Free local sample; review flags AI Content Studio Creates a new article or page draft Writing route and budget Growth Intelligence Finds prioritized growth tasks Saved reports; free local scan Content Refresh & Optimization Makes an improved copy of a published page Writing route, explicit consent Search Performance Optimization Guides SEO title and description generation Existing page and AI route for generation Visual Content Studio Guides featured image creation Unpublished draft, image route Content Strategy & Architecture Displays saved keyword clusters Recent strategy plan Competitive Intelligence Displays competitor-only opportunities Recent saved missing-keyword report Traffic Recovery Displays pages losing search clicks Aligned current and prior GSC page reports Internal Linking Intelligence Suggests related internal links Recent stored-content strategy audit AI Search & Visibility Flags answer clarity and structure Recent stored-content strategy audit Local Search Accelerator Checks service + city coverage and suggests an outline Real service area; local inventory Choose a Bean Open ContentLode → Turnkey Solutions , choose the task, read its instructions and check the prerequisite. If it sends you to a research screen, that is a separate action, not an automatic purchase. Select a single relevant task first. Use the original editor to verify changes, and keep the original URL when improving an existing page. When a Bean has no results The current strategy and Search Console freshness window is 30 days; competitor reports use 60 days. A missing or old report, mismatched property or market, or no qualifying finding can all produce an empty screen. Refresh the appropriate report only when needed. Empty does not mean your site has no problems or no opportunities."
+  },
+  {
+    "slug": "doctor",
+    "category": "Turnkey Solutions",
+    "level": "Start",
+    "tabs": [
+      "magic",
+      "audit"
+    ],
+    "title": "Website Health & Optimization: find out what needs attention",
+    "text": "Open Turnkey Solutions and choose Check my website. The quick check uses up to 50 recently modified published, public, editable posts and pages. It looks for missing custom SEO titles/descriptions, a short stored body and blog posts with no featured image. No model request is made. Work through the findings Start with an important service page rather than fixing every flag indiscriminately. Open the editor from the finding. Verify the page as a visitor, including custom fields, template content and any existing SEO output. If a title or description genuinely needs improvement, open Search Performance Optimization. If the page itself is incomplete, use Content Refresh & Optimization or edit it manually. If you need live HTML, broken links or sitemap problems, use Technical site scan instead of relying on the quick check. Short content is a review signal, not a required length. A contact page may need only a few lines. A custom theme may render information that the stored body does not contain. Missing custom title metadata is not proof that the browser title is missing. A featured image is not required on every post. Verify the result Reopen the free check after making approved edits. Check the actual page and search settings. Website Health & Optimization does not automatically fix, delete, rewrite or publish anything. The separate Content audit provides additional stored-page review options. Use the technical crawler for rendered-site observations."
+  },
+  {
+    "slug": "local",
+    "category": "Turnkey Solutions",
+    "level": "Grow",
+    "tabs": [
+      "magic"
+    ],
+    "title": "Local Search Accelerator: plan real local service pages",
+    "text": "Use this Bean when your business serves specific cities or regions. Enter one real service and one city. ContentLode checks sampled existing titles, URL slugs and target keywords, then shows a basic outline and a writing shortcut when no close match is found. Example An electrical contractor serving Perry, Georgia enters “EV charger installation” and “Perry, GA.” Check whether an existing page already answers that query. If so, improve it rather than creating a competing URL. If not, review the outline and provide verified details such as actual service boundaries, equipment supported, scheduling process and relevant licensing information that you can substantiate. Build a useful page Include who you help, what the service includes, how the process works, specific local considerations you can verify, common questions and a clear way to request service. Link to the parent service page and relevant location hub where useful. Do not generate dozens of identical city pages or invent local offices, project examples, reviews or addresses. Avoid keyword-stuffed headings and unnecessary repetition. Limits The coverage check is lexical and bounded, not live local rank tracking, Google Business Profile management or competitor discovery. A similar title may represent a different intent, and a different title can cover the same intent. Review the live site before committing to a new URL. Creating the draft is a separate paid writing action; the planner itself is free."
+  },
+  {
+    "slug": "providers",
+    "category": "Connections",
+    "level": "Configure",
+    "tabs": [
+      "integrations"
+    ],
+    "title": "Connect an AI provider and choose a model",
+    "text": "Go to ContentLode → All tools → AI connections . You need only one working writing route to start. The native WordPress connector uses the site's configured AI client and provider; named routes use an exact model and WordPress-managed connector after your explicit confirmation. Old direct AI credentials are retained but not sent or transferred. Provider Supported use Credential starting point OpenAI Text, image generation, vision ALT through WordPress https://platform.openai.com/api-keys Anthropic Text via installed WordPress connector, when supported https://console.anthropic.com/ Gemini Text via installed WordPress connector, when supported https://aistudio.google.com/ xAI Grok Text via installed WordPress connector, when supported https://console.x.ai/ Perplexity Text via installed WordPress connector; separate optional Agent API source research https://www.perplexity.ai/ fal.ai Queued image generation/editing https://fal.ai/dashboard/keys Pexels Stock-photo search https://www.pexels.com/api/ DataForSEO Keyword and competitor research https://app.dataforseo.com/ Setup Create a dedicated provider project/key with the relevant permission and billing enabled if required. A consumer chat subscription does not generally establish API access. Set up writing and image generation through WordPress Settings → Connectors. Confirm a named connector and model in ContentLode before generation resumes. DataForSEO uses its own API login and password; separate Perplexity source research requires explicit authorization. Optionally refresh model metadata through the configured WordPress connector; availability depends on the installed connector and model. The separate Perplexity Agent API research model does not choose your writing provider. Open Models & budgets, select the writing and metadata route, and set conservative limits. Automatic provider fallback is disabled; deliberately choose a different route if needed. Run one explicitly paid connection test and inspect API usage and the provider dashboard. A blank secret field normally retains the stored value. Removing the saved credential does not remove a wp-config constant. Never paste keys into a brief, support ticket, Turnkey Solutions conversation or shared screenshot. Model availability and prices can change; consult the provider's own dashboard. DataForSEO signup and API access DataForSEO is an optional, separately billed research provider. New customers may create an account on the provider website. See the ContentLode provider setup guide for setup information. Retrieve the API login and password in your DataForSEO dashboard and enter them in AI connections. No signup or paid request happens automatically."
+  },
+  {
+    "slug": "budget",
+    "category": "Connections",
+    "level": "Configure",
+    "tabs": [
+      "routing",
+      "usage"
+    ],
+    "title": "AI budgets, costs and usage limits",
+    "text": "DataForSEO reports the task cost when available. That amount replaces the initial reservation. Unknown costs keep their reservation. The usage screen includes estimates. Check your provider for actual charges. Each site has its own limits. Configure Open Models & budgets and set the writing, metadata and image routes. Enter current model pricing and conservative allowances for calls where costs are unknown. Set daily and monthly dollar allowances. Under Brand & settings review daily/monthly request counts and monthly image limits. The onboarding budget cannot raise your existing daily allowance. A $0 daily or monthly allowance prevents new paid operations that use the ledger. Understand the ledger Attempts may be counted before a request is sent, even if no usable content returns. A timeout can be billed by a provider. Automatic provider fallback is disabled. Deliberately choose a different route and retry only after checking billing. Native, search/tool and image-specific costs may differ from estimates. No unused allowance is automatically refunded in the ledger. Some DataForSEO reported charges are captured when available. Example budget For a $25 monthly allowance, start with one draft and one image. Compare ContentLode's estimated accounting with actual provider usage. Adjust allowances and request limits to fit your tolerance before enabling a recurring queue. Do not assume a certain number of articles can always be generated for $25: model, length, image resolution and provider pricing change. Troubleshooting If a request is blocked, verify generation is enabled, daily and monthly estimates, request limits, image limits and the selected route. Do not raise all limits blindly. If usage looks unexpected, pause new generation and inspect Activity and the provider invoice. Independent schedules and in-flight remote image jobs require separate controls."
+  },
+  {
+    "slug": "brand",
+    "category": "Connections",
+    "level": "Configure",
+    "tabs": [
+      "settings"
+    ],
+    "title": "Brand profile, tone and editorial rules",
+    "text": "A strong brand profile improves relevance without asking the model to guess your business facts. Open Getting started or Brand & settings. Enter the verified business name, target audience, writing tone and specific editorial rules. Example profile Business: a residential electrical contractor. Audience: homeowners in the actual Middle Georgia service area. Voice: plainspoken, reassuring and practical. Rules: use the approved company name; never claim emergency availability or a certification unless confirmed; avoid invented testimonials; distinguish advice from professional service; use the approved contact process. Maintain the profile Use the Do It For Me wizard to save business, audience and goal. Check the saved values when your services, pricing or target audience changes. Settings and onboarding have overlapping context; keep both accurate. Changing them does not retroactively rewrite drafts or automatically refresh live pages. The wizard's competitors are saved locally and do not automatically become research in every writing request. Briefs and privacy Give each draft an editorial brief with approved facts, desired angle, target keyword and relevant constraints. Do not include customer identities, confidential contracts, provider keys, passwords or restricted information. Draft inputs and sampled existing content may be sent to the configured AI provider, without automatic alternate-provider retry. Treat prompts as external disclosure. Review output for consistency and accuracy even with a detailed profile."
+  },
+  {
+    "slug": "providers-troubleshoot",
+    "category": "Connections",
+    "level": "Configure",
+    "tabs": [
+      "integrations",
+      "routing"
+    ],
+    "title": "Provider models, connection tests and credential errors",
+    "text": "Named WordPress text connector setup Open AI connections, choose OpenAI, Anthropic, Gemini, Grok or Perplexity, configure its WordPress connector in Settings → Connectors, explicitly confirm the route and model ID, then go to Models & budgets to choose the appropriate draft and metadata routes. Connector availability and support checks do not prove successful inference. A paid connection test validates one request for that route; connector model metadata is not equivalent to a generation test. Do not select fal.ai or Pexels for text writing simply because credentials are available; they serve visual workflows. When an API returns an error 401 generally indicates missing or invalid authentication; verify the key and correct provider project. 403 can reflect permission, product access or organization restrictions. 429 can indicate rate limits, quota or billing restrictions; inspect the provider message and do not immediately retry. 400 can reflect a bad model ID or unsupported parameters. A timeout or invalid response does not mean that the provider did not charge. If ContentLode refuses a model, verify the exact ID and adapter capability. Native WordPress route Use the WordPress native connectors link in AI connections. Configure the available provider and verify text/image capability. The installed WordPress AI client and provider configuration determine what is supported. Neither native nor named text/image/vision routes read a legacy ContentLode direct key. Named routes stop before inference if the exact selected model/connector is unavailable. Separate source research and queued image services retain explicit opt-in. A native image capability is not required for fal.ai generation. Rotate a credential safely Pause relevant jobs, create or rotate the dedicated provider key, update the saved value and verify a single test. If a wp-config constant is set, it overrides the database credential. Remove old keys at the provider when no longer required. Keep secrets out of logs and screenshots. Update allowance estimates using current provider rates and review actual billing before resuming automation."
+  },
+  {
+    "slug": "writer",
+    "category": "Content creation",
+    "level": "Create",
+    "tabs": [
+      "studio"
+    ],
+    "title": "Create your first optimized article or page",
+    "text": "Open Content studio or Turnkey Solutions → AI Content Studio. Choose a single topic that serves a real customer need. Check existing content before creating a new page. Generate a draft Enter a working topic and primary search phrase. Use the language customers actually use, not a long list of repeated keywords. Add an editorial brief with verified facts, required sections, tone and source notes. For a service page, describe the service, customer, service area, process and conversion action. Select blog post or page and a target word count between 400 and 2,500. This is a target, not a guaranteed length. Confirm the AI route and budget. Click Generate draft once. The result is saved as an unpublished WordPress draft if validation succeeds. Open the editor. Verify title, body, headings, facts, links, metadata, image rights and accessibility before publication. The generator uses H2/H3 body headings and expects the theme to supply the page H1. Suggested links are restricted to a sampled list of existing published URLs; links outside the approved catalog may be stripped. Generated metadata uses the active SEO configuration. If automatic fal imagery was explicitly enabled, it may start a separate image job. What if it fails? An invalid JSON response, duplicate slug or substantially short output can prevent saving. Check Activity, Drafts and provider billing before resubmitting. A paid request may still have occurred. Simplify a complicated brief, reduce the target length or choose a model with appropriate output capacity. Never publish an unreviewed draft simply because its SEO fields are filled."
+  },
+  {
+    "slug": "refresh",
+    "category": "Content creation",
+    "level": "Create",
+    "tabs": [
+      "studio",
+      "magic"
+    ],
+    "title": "Improve an existing page without losing its URL",
+    "text": "Content Refresh & Optimization and Content studio expansion workflow create a separate draft for comparison. They never replace the published source automatically. Use Content Refresh & Optimization Open Turnkey Solutions → Improve an existing page. Select an editable published source from the recent list. Explain the specific improvements: update old details, clarify the service, answer missing questions or reorganize sections. Supply verified facts and sources. Acknowledge the paid request and submit once. If the source changed after selection, choose it again and review the new version. Compare the draft against the original. Check whether important content, existing links, conversion elements and structured data must be preserved. Transfer only approved changes to the original page in the editor. Preserve the original slug and canonical unless you have a separate migration plan. Do not publish the expansion copy as a duplicate page. Content Refresh & Optimization explicitly skips automatic imagery. A separate image action can be used after review. A standard Content Studio expansion may use configured automatic imagery. Evaluate improvement Capture the original report window and editorial changes. Later review comparable Search Console periods, actual inquiries and page behavior. A traffic change alone is not proof that the rewrite caused it. If the page is seasonal or the search intent changed, a rewrite may not be the right solution. Keep a WordPress revision or backup for rollback."
+  },
+  {
+    "slug": "images",
+    "category": "Visual tools",
+    "level": "Create",
+    "tabs": [
+      "images"
+    ],
+    "title": "Generate a featured image with fal.ai or OpenAI",
+    "text": "Use Image studio to create a featured image for a draft or pending item. Choose a configured native, named WordPress OpenAI connector or fal.ai image route in Models & budgets. Existing featured images are protected by the standard generation workflow. fal.ai workflow Save a fal key in AI connections and select a model preset and estimated allowance. Configure the visual style and aspect ratio. Select an unpublished post/page, provide a descriptive prompt, and submit one job. The remote request is queued; refresh Image studio to see status or use the supported polling controls. On success, validated raster image bytes are imported into WordPress, with optional WebP conversion, and attached if the target is still eligible. Select a model FLUX presets are useful for editorial illustrations and photographic-style concepts. Recraft presets suit graphics and illustration. Nano Banana is another creative option. Model availability and resolution vary; preset allowances are not live provider prices. OpenAI and native routes depend on their model capabilities. Do not assume identical size settings across providers. Write good prompts Describe subject, composition, lighting, visual style, landscape or portrait crop, and exclusions. Example: editorial illustration of a tidy electrical panel in a modern utility room, natural light, no logos, no text, landscape format. Do not pass generated illustrations off as actual employees, customer projects, restaurants or properties. Use authentic photography for claims about real places and work. If a job stalls Check request ID and Activity, WordPress cron and the provider dashboard. Do not submit again just because a request timed out. The fal queue stops polling after five consecutive status failures or 24 hours. It supports up to 20 active jobs and 100 local history records; dismiss completed jobs to free space. Pausing new generation cannot cancel work already sent remotely."
+  },
+  {
+    "slug": "alt",
+    "category": "Visual tools",
+    "level": "Create",
+    "tabs": [
+      "image-ops"
+    ],
+    "title": "Accessible ALT text and image operations",
+    "text": "ALT text describes the meaningful visual information for a person who cannot see the image. It is not a keyword stuffing field. Decorative images may appropriately use empty ALT in context, while a linked image may need to describe its function. Generate ALT suggestions Open Image operations. Configure OpenAI in WordPress Settings → Connectors, confirm its named connector in ContentLode, and authorize image analysis with the selected vision model. Previously queued direct ALT requests need reapproval and requeueing. Select an eligible Media Library image or a supported batch, review the cost and generate suggestions. The vision workflow analyzes the actual image rather than just the post title. Review its output, correct errors and apply only appropriate descriptions. Existing nonempty ALT is protected unless you explicitly allow replacement. Supported operations retain prior values for restoration. Example For a meaningful image showing an electrician checking a panel, use “Electrician checking circuit breakers inside an electrical panel,” if accurate. Do not add a city, certification or company claim that is not visible or otherwise established. If an illustration is purely decorative, leave the context-appropriate empty ALT rather than forcing a generated description. Review and verification Inspect the image in its actual page context. WordPress attachment ALT changes may not automatically update existing hard-coded HTML or block attributes. Review the rendered page and editor. Image operations are review-first; do not run a paid batch without checking the selected images, expected allowance and data you are authorized to send. If a source image changes, generate a new suggestion rather than applying a stale one."
+  },
+  {
+    "slug": "edit-images",
+    "category": "Visual tools",
+    "level": "Create",
+    "tabs": [
+      "image-ops"
+    ],
+    "title": "Edit images, insert supporting visuals and replace featured images",
+    "text": "These workflows create new assets before approved changes. The original image is not automatically deleted. Use Image operations for existing content and the standard Image studio for a new draft. Edit an image Choose a supported Media Library source, describe the desired edit and submit through the configured fal editing workflow (FLUX Kontext). Review the result as a separate attachment. An edit may alter unintended details, so verify factual subjects, faces, branding and rights before using it. Use the supported approval workflow to assign it where applicable. Insert an in-content image Generate a supporting image for the selected post/page, then review placement. Current automatic placement supports Classic Editor HTML before the first H2 or at the end. The workflow does not intelligently rewrite arbitrary page-builder structures or ACF fields. Inspect the preview and make manual adjustments if needed. Review ALT, crop and loading behavior. Bulk featured replacement Select up to 20 posts per batch. Generate replacement assets, review each result, then explicitly approve assignment. The existing image remains available for supported rollback. If another editor changed the target while generation was running, review the new state rather than force an old replacement. The bulk feature targets featured images, not every embedded image on the site. Before approving Check that the new image represents the page honestly, is not a duplicate, fits the theme, uses the correct rights and is reasonably sized. Restore the original through the supported operation if needed. Do not assume rollback reverses unrelated editor changes or provider costs. If an assignment fails, inspect the Media Library first: the generated asset may already exist."
+  },
+  {
+    "slug": "stock",
+    "category": "Visual tools",
+    "level": "Create",
+    "tabs": [
+      "images"
+    ],
+    "title": "Find and use authentic stock photography",
+    "text": "Stock photography is appropriate when the article needs a real photograph rather than a generated illustration. Use your own authorized photos first for real staff, customer projects, locations and business claims. The Pexels integration searches stock images; it does not prove that a photo depicts a specific business or event. Use Pexels Obtain an API key through the provider and save it in AI connections. Open Image studio and enter a relevant query in the Pexels search form. Inspect results and choose a suitable photo manually. Verify the source and photographer information and any applicable restrictions. Import using the provided workflow and review the stored attribution and source metadata. Add visible credit where required or appropriate under the provider terms. Verify the selected image and ALT in the editor before publication. Pexels search is separate from the paid AI generation ledger, but provider quotas and terms still apply. Results are cached for a short period. It is not an automatic image selector. No Unsplash adapter is included in this version. Do not scrape images from competitor sites, use a photo as evidence of work your business did not do, or assume every third-party image is licensed for every use."
+  },
+  {
+    "slug": "media-ids",
+    "category": "Visual tools",
+    "level": "Create",
+    "tabs": [
+      "image-ops"
+    ],
+    "title": "Find the right attachment and post IDs for batch jobs",
+    "text": "Image operations uses IDs, not filenames or URLs. The Recent media and content IDs section lists recent items for convenience. ALT and edit operations expect Media Library attachment IDs; inline illustrations and featured replacement expect post/page IDs. Enter up to 20 comma-separated IDs for supported batch operations, and use a single image for editing. Step-by-step Open Image operations and review the recent media/content lists. If the target is not listed, open its WordPress edit screen and inspect the numeric post or attachment ID in the edit URL or use the site's normal Media Library details. Select the intended operation. Enter only IDs of the correct object type. For inline/replace, select the fal generation model and aspect ratio. For edit, describe the visual change. For inline, choose end of article or before first H2. Confirm permission to process the content/images and the spending allowance. Submit once. Follow the job history rather than repeatedly resubmitting. Review output and apply using the supported approval action. Check whether the target has changed since the job started. If stale, review a new job instead of applying an old one. Restore original values using the supported rollback action if needed. Automatic ALT Image operations settings include the optional automatic analysis of newly generated AI images to fill missing Media Library ALT, with an explicitly authorized WordPress OpenAI connector and vision model. Review accessibility before publication. Enabling it may add paid requests beyond image generation. It is not a full existing-library backfill or automatic update of every embedded ALT attribute."
+  },
+  {
+    "slug": "keyword",
+    "category": "Research",
+    "level": "Grow",
+    "tabs": [
+      "research"
+    ],
+    "title": "Keyword research with DataForSEO",
+    "text": " Preview for free. Enter your business, market and services or paste up to 1,000 phrases for search volume. Related ideas accepts 20 starting phrases. Check the list, estimated cost and temporary reserve before approving. Matching results are reused for 30 days from the most recent 20 paid reports. Economy uses WP-Cron for up to seven days or you can check manually. A preview expires in 15 minutes. Search history and the latest results remain on this site until replaced or the plugin is deleted. \n Read the metrics \n Search volume is an estimate for a location and language, not guaranteed traffic. CPC is estimated paid-search cost, not organic revenue. Google Ads competition describes advertising competition, not organic difficulty. Keyword variants may have overlapping demand. Use location code 2840 for United States when relevant and language en for English; choose the actual market rather than copying these defaults blindly. \n Workflow \n Research a handful of service or topic phrases. Compare results against existing pages and actual customer intent. Save the relevant primary keyword and select Create draft only when there is a distinct need. For a currently ranked page, consider an improvement draft instead. The most recent keyword result can provide exact-match context to the writer. Use the supplied editorial brief to add verified facts. \n Costs and errors \n New research may incur DataForSEO charges. Reopening saved results does not require another paid call. A result with zero or missing volume is not proof there is no demand. If results are empty, verify credentials, market, endpoint mode and provider balance. Do not repeatedly submit the same request when the provider returns an error or times out. \n"
+  },
+  {
+    "slug": "competitor",
+    "category": "Research",
+    "level": "Grow",
+    "tabs": [
+      "competitors"
+    ],
+    "title": "Competitor research and content gaps",
+    "text": "Open Competitor research after connecting DataForSEO. Use actual competing domains rather than assuming the biggest website in your industry is your relevant rival. Enter your site, competitor, market, language, research mode and limit (up to 200 sampled results per request). Three modes Competitor-only keywords find observed competitor rankings not observed for your domain in the sampled data. Shared keywords show common rankings. Ranked keywords sample a competitor's overall organic visibility. These are provider database observations, not a full live crawl or complete ranking inventory. Interpret and act Review keyword, estimated demand, organic difficulty where available, competitor rank and ranking URL. The planning score weights demand, difficulty and competitor rank; it is not expected traffic or a probability of success. The local inventory compares titles, slugs and target keywords for up to 500 published pages. Check actual content and search intent before creating a new page. Save reports for several relevant competitors in the same market. Cross-competitor comparison reuses saved reports without extra API calls. Use Competitive Intelligence to find candidate gaps from matching-domain missing reports retrieved within 60 days. Exclude irrelevant queries, competitor brand navigational searches and content outside your real services. Review a competitor's structure for ideas, not to copy their text. Next step Create a distinct brief or improve an existing page. Export CSV for editorial planning if useful. If there is no gap in the sample, consider other relevant competitors or first-party customer questions rather than purchasing repeated reports blindly."
+  },
+  {
+    "slug": "strategy",
+    "category": "Research",
+    "level": "Grow",
+    "tabs": [
+      "strategy"
+    ],
+    "title": "Build topic clusters and an editorial roadmap",
+    "text": "Open SEO & GEO strategy. Use a saved keyword report, competitor research or your own topic list. Create a candidate plan and review the suggested pillars and supporting topics. Content Strategy & Architecture shows up to 20 clusters from a plan retrieved within 30 days. What a cluster means A pillar is the broad page that explains the main subject. Supporting pages answer distinct related needs and link back where useful. For an electrical contractor, electrical services could be a hub, with panel upgrades, EV chargers and lighting as distinct service topics. A homeowner question about charger installation may deserve a guide only if it serves a different intent from the service page. Plan in stages Confirm each topic belongs to the business and its audience. Match it to existing content using the local inventory, then manually verify potential overlaps. Choose one primary page for each distinct intent; decide whether to improve or create. Review the 30/60/90-day roadmap, prioritizing important service pages and useful supporting content. Add contextual links, publish only after review and use Search Console to measure outcomes. The current clustering is lexical, not semantic or SERP-based. Topical authority is a strategy concept, not a measured Google score. Do not manufacture thin pages simply because keywords vary. Related search terms can belong on one comprehensive page. ContentLode's plans are recommendations; no additional AI or DataForSEO requests occur merely from analyzing existing data."
+  },
+  {
+    "slug": "source-research",
+    "category": "Research",
+    "level": "Grow",
+    "tabs": [
+      "research"
+    ],
+    "title": "Research with Perplexity and verify sources",
+    "text": "ContentLode's separate source-research form is available in Keyword research when the optional separate Perplexity Agent API research connection is explicitly enabled. It provides research material to inspect, not an independently verified fact-checking service. This is separate from DataForSEO keyword metrics and does not make every writing request a live web search. Workflow Save a dedicated Perplexity API credential in AI connections, enable separate source research explicitly, and choose a supported namespaced Agent API model ID; do not assume a legacy Sonar identifier works with this endpoint. Check budget and provider permissions. Submit a concise public research topic, such as “official guidance on residential EV charger installation.” A new research request can incur charges including tool costs that are not fully captured by estimates. Review returned notes and source references. Open the original sources, verify relevance, publication date, jurisdiction and exact support for each claim. A source link is not automatically evidence of correctness. Copy only verified, relevant facts and sources into an editorial brief. The draft generator's internal link allowlist may remove unapproved external links; insert independently verified external references manually during review if appropriate. Avoid common mistakes Do not use research output to fabricate reviews, clinical claims, legal advice, recent news or competitive statistics. Do not send confidential research queries or client details without authorization. If a provider call fails, inspect its dashboard and Activity before retrying. Source research does not replace professional review of high-stakes or regulated content."
+  },
+  {
+    "slug": "linking",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "strategy"
+    ],
+    "title": "Internal links, duplicate topics and orphan pages",
+    "text": "Run the stored-content strategy audit in SEO & GEO strategy. It examines up to 500 published posts/pages, stored titles, body vocabulary, headings, SEO metadata and internal links. Internal Linking Intelligence uses a recent saved audit to suggest related destinations. Add a useful link Select the page to link from in Internal Linking Intelligence. Review candidate destinations and the reason. Open both pages, choose a naturally relevant passage, use descriptive anchor text and point to the preferred live URL. Verify that the destination is not broken or redirected unnecessarily. Avoid automatically inserting a fixed anchor into every page. Interpret overlapping pages Two pages targeting similar language may compete, but they can also meet different intentions. Review actual Search Console query/page overlap, the live pages and business role. If consolidation is justified, choose the preferred page, preserve valuable information, update internal links and plan redirects separately. Never delete or redirect a page solely because a similarity score is high. Orphans and limitations A page with no incoming stored-body links is a potential orphan. Navigation, breadcrumbs, template-generated links and ACF content may be missed. Use Technical site scan and sitemap/inventory comparison before declaring a true orphan. Duplicate detection uses lexical similarity, not a full semantic or rendered comparison. Internal Linking Intelligence recommends links; it does not automatically edit published articles."
+  },
+  {
+    "slug": "geo",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "strategy"
+    ],
+    "title": "SEO, AIO and GEO: make your content clearer",
+    "text": "ContentLode's initial AIO/GEO audit evaluates editorial signals such as opening answer clarity, heading structure, content depth, reference links and stored JSON-LD. It does not measure actual AI citations or promise visibility in an answer engine. AI Search & Visibility displays relevant findings from a recent saved strategy audit. Improve a page State the answer or service clearly near the beginning. Use descriptive H2/H3 headings and useful paragraphs, tables or examples where appropriate. Make business identity, service area and relevant facts consistent. Add first-hand expertise, original observations and evidence you are authorized to publish. Link to reliable sources when factual claims need support; verify the source actually supports the claim. Update dates and factual information when appropriate. Avoid misleading optimization Do not invent citations, credentials, reviews, statistics, local addresses or an FAQ solely for schema. Do not assume a word count or keyword density guarantees performance. A short page that satisfies the user's need can be better than a long generic page. Content quality checks cannot independently verify every claim. Measure results Use Search Console for actual Google search data and GA4 for observed engagement. ContentLode has no dedicated AI answer-engine citation monitoring, live AI ranking score or attribution of AI traffic to a particular optimization. If you manually monitor AI responses, record prompt, date, platform and sources and treat results as samples, not universal visibility."
+  },
+  {
+    "slug": "native",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "native-seo",
+      "seo"
+    ],
+    "title": "Native SEO versus integration mode",
+    "text": "ContentLode defaults to Integration mode. It can operate with an existing SEO plugin without intentionally emitting duplicate native SEO output. The current generation adapter writes SEOPress fields in integration mode; it does not write Yoast or Rank Math fields just because those plugins are installed. Standalone mode writes native ContentLode metadata and manages supported frontend SEO features. Choose the safe mode If you already use a working SEO plugin, keep it active until you have completed migration on staging. If you have no SEO plugin and want ContentLode to manage native SEO, review its settings and required acknowledgement first. Known competing plugin detection blocks native output when a conflict is found; custom theme tags, MU plugins and unknown plugins can still conflict. Configure native SEO Open SEO settings & migration. Set verified homepage fallback metadata, social settings and optional basic organization/site schema. Review archive indexing choices. For posts and pages, use the native editor metabox for custom title, description, primary keyword, canonical and supported social/robots settings. ContentLode relies on normal WordPress title-tag and wp_head behavior. Verify actual HTML Check homepage, service page, article, archive, pagination, noindex page and 404. Confirm one correct title, intended description, canonical and robots directives. Check social previews and the core XML sitemap. Clear cache after changes. Inspect custom post types and multilingual sites separately; comprehensive per-item custom post type and taxonomy metadata is not supported. If anything is wrong, return to Integration mode and reactivate the previous SEO plugin, if used."
+  },
+  {
+    "slug": "migration",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "native-seo"
+    ],
+    "title": "Migrate from SEOPress, Yoast or Rank Math",
+    "text": "Do not uninstall your existing SEO plugin simply because ContentLode is installed. Migration preserves supported source metadata; it does not reproduce every feature of a third-party SEO plugin. Staging migration checklist Back up files and database. Clone the site to a safe staging environment. Open SEO settings & migration. Choose the current SEO plugin and run the preview for batch 1. Each batch covers up to 100 posts/pages. Review the candidate counts, enable Apply import and process all batches. Existing nonempty destination fields are protected; source values are not deleted. Compare native and source metadata: titles, descriptions, keywords, canonical URLs, supported robots flags and social fields. Dynamic title placeholders are skipped, not expanded. Manually recreate global rules, template titles, archives, redirect databases, sitemap configuration, custom schema, taxonomy and custom-post-type settings where needed. On staging only, deactivate the previous SEO plugin, then enable standalone mode with the acknowledgement. Clear caches and inspect actual HTML, robots.txt, XML sitemap and redirects. Verify protected/noindex content, representative pages, analytics and Search Console configuration before a production change. AIOSEO migration is not supported by this version. Existing redirects and advanced schema are not imported from any of these plugins. If a crucial feature is missing, remain in Integration mode. Roll back Switch ContentLode back to Integration mode, reactivate the previous SEO plugin and clear cache. Source metadata remains, but newly generated native fields do not automatically sync back. Restore backups if necessary. Verify output again; never assume a database import alone proves a successful migration."
+  },
+  {
+    "slug": "indexing",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "native-seo"
+    ],
+    "title": "Indexing, canonicals, sitemaps and robots.txt",
+    "text": "A canonical URL signals a preferred version; noindex tells supporting search engines not to index a page when they can read the directive. A robots.txt disallow restricts crawling, not necessarily indexing. An XML sitemap helps discovery but does not guarantee that a page will be indexed. Use native controls carefully In standalone mode, set the intended canonical only if a different preferred URL is justified. Leave the normal WordPress canonical behavior in place for ordinary pages. Use noindex for content that genuinely should not appear in search, not to fix an arbitrary low ranking. Global WordPress search visibility and password protection remain important. Review the core WordPress sitemap at /wp-sitemap.xml. Supported noindex posts/pages are filtered from the native sitemap; custom plugin or hosting output may behave differently. ContentLode supports optional archive indexing controls and limited virtual robots.txt paths. A physical robots.txt or server rule can override virtual output. The native robots editor supports specific Allow/Disallow paths, not regex or wildcards, and does not expose a sitewide blocking rule. Diagnose a missing page Check that the URL returns the intended status, is public, has a correct canonical, is not blocked or noindexed unintentionally and has helpful internal links. In Search Console, inspect the URL and report context. Do not request indexing repeatedly without correcting the cause. Never remove access protections merely to make the crawler work. The plugin's local audit is not proof of Google's indexed state."
+  },
+  {
+    "slug": "redirects",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "native-seo"
+    ],
+    "title": "Redirects, social previews, schema and breadcrumbs",
+    "text": "Redirects Native SEO supports up to 500 same-site exact-path 301/302 rules. A 301 is appropriate for an intended permanent move; a 302 is a temporary redirect. Start with the temporary option on staging while validating behavior. Enter the original and destination path; confirm that the source is truly meant to move and the target works. The current engine does not support regex, external destinations, query-string or encoded paths. It checks stored rules for cycles, but server rules or other plugins can still create loops. A redirect can override an existing public page, so inspect the original before saving. Social previews and schema Set social title, description and image for important pages; verify actual Open Graph and Twitter/X markup. Basic optional WebSite, Organization and WebPage JSON-LD is supported in standalone mode. Only include accurate organization details and authorized logo URLs. Schema syntax checks are not a guarantee of rich results or eligibility. Advanced schema builders, product schema and automatic FAQ/review markup are not part of this version. Breadcrumbs The shortcode [contentlode_breadcrumbs] displays navigation for supported posts/pages and hierarchical parents in standalone mode. Placement is manual; breadcrumb schema is not automatically added. Verify appearance and links in the chosen theme. Use only one intended breadcrumb system to avoid duplication."
+  },
+  {
+    "slug": "metadata",
+    "category": "SEO and AI discovery",
+    "level": "Optimize",
+    "tabs": [
+      "seo"
+    ],
+    "title": "Search Performance Optimization: titles and descriptions",
+    "text": "Search titles and descriptions help communicate what a page offers. Search engines may choose a different snippet. A title length or description length is an editorial target, not a ranking rule. Generate metadata for one page Open Search titles & descriptions (or Turnkey Solutions → Search Performance Optimization). Choose an existing post or page from the recent selector. Confirm the intended search phrase and real content. Use a different page if the selected URL does not serve the intended query. By default, the generation workflow fills missing supported SEO fields. Leave overwrite disabled unless you have reviewed existing values and explicitly want to replace them. Check your metadata AI route, available budget and provider permission. Generate once and review the result in the editor. Verify the rendered source on the live page after clearing cache. The active SEO mode determines where generated fields are stored: SEOPress in integration mode, native ContentLode fields in active standalone mode. Yoast and Rank Math migration support does not mean integration-mode AI output writes their fields. Write a strong search snippet For a service page, a good title names the real service and location when relevant, and a description communicates the actual value and next action. Example: “EV Charger Installation in Perry, GA” with a description about the installation process and how to request an estimate, if the business offers that service. Avoid invented guarantees, pricing, reviews, opening hours or certifications. Troubleshoot missing output Check whether existing fields prevented a request, the selected route is ready, and the theme or other SEO plugin is outputting the actual title/description. Metadata generation can change fields on the selected published page when authorized; unlike an expansion draft, it is not a copy-only workflow. Record prior values before enabling overwrite."
+  },
+  {
+    "slug": "google",
+    "category": "Analytics",
+    "level": "Measure",
+    "tabs": [
+      "google"
+    ],
+    "title": "Connect Google Search Console and GA4 step by step",
+    "text": "Use your own Google Cloud OAuth configuration. ContentLode asks for read-only Search Console and Analytics permissions, not permission to modify your Google properties. Google Cloud preparation Open https://console.cloud.google.com/ and choose or create a project you control. Enable the Google Search Console API and Google Analytics Data API (not just the Admin API). Configure OAuth consent/audience. If using an external testing app, add your Google account as a test user. Testing refresh tokens may expire; commercial OAuth verification may be required. Create a Web application OAuth client. Copy the exact HTTPS callback URI displayed in ContentLode → Google connections into Authorized redirect URIs. Match domain, path and query string exactly. Save the client ID and secret in ContentLode. Keep the secret out of screenshots and chat. Property setup Enter the exact Search Console property (for example sc-domain:example.com or https://example.com/ for an accessible URL-prefix property). Enter the numeric GA4 property ID, not the G- measurement ID, and exact hostname. Choose a 7, 28 or 90-day window. Authorize with an account that can read the properties. If needed, list accessible Search Console properties and copy the correct one. GA4 property discovery is not provided. Test and troubleshoot In Search performance, refresh each desired report separately. A successful report validates that specific permission. Redirect mismatch usually means the registered URI differs; access denial may mean a test-user, account, scope or property problem. Changing credentials/property/date range clears incompatible cached reports. Local disconnect clears local tokens/data; Google revocation is separate and may affect grants for the same client. Use Google account controls when appropriate. These reads do not spend AI credits; Google quotas and terms apply."
+  },
+  {
+    "slug": "metrics",
+    "category": "Analytics",
+    "level": "Measure",
+    "tabs": [
+      "performance",
+      "gaps"
+    ],
+    "title": "Understand search performance and find opportunities",
+    "text": "Search Console reports include totals, pages, queries, query/page pairs and previous-period pages. Individual reports return up to 500 rows (totals one row), and display may be further limited. These are samples, not a complete export. Search Console uses final web search data through three days before the current Pacific date. Read the report Clicks count search-result clicks; impressions count observed result appearances; CTR is clicks divided by impressions; average position is an aggregate, not a fixed current rank. GA4 shows page views, active users and engagement time for the configured hostname; active users across paths are not additive. Google may threshold or aggregate data. Date labels across the systems are not exact timestamp alignment. Turn evidence into action Refresh query/page pairs, then open Content opportunities. Candidate rules include at least 50 impressions and average position 4–20, or top-ten position with CTR below 2%. These thresholds help prioritize review, not predict improvements. For high impressions and low CTR, inspect intent, actual search appearance and relevant content. For multiple pages appearing for a query, check whether they serve different needs before consolidating. Monitor declines Traffic Recovery requires current and previous page reports with aligned property/date windows and recent retrieval. Review clicks, baseline, seasonality, changes in demand and technical conditions. If a page needs content improvement, use Content Refresh & Optimization. Do not assume every decline is caused by writing quality. Report missing rows as unavailable, not zero. Record the report date before publishing changes and compare later periods with the same method."
+  },
+  {
+    "slug": "crawler",
+    "category": "Technical SEO",
+    "level": "Optimize",
+    "tabs": [
+      "crawler"
+    ],
+    "title": "Run a technical site scan",
+    "text": "Technical site scan requests the site's own public HTML, not a JavaScript-rendering browser. It is a bounded same-origin crawler and never makes paid AI calls. It does not change pages or SEO settings. Run a scan Confirm the site has an accessible HTTPS public URL. Keep staging privacy restrictions intact; do not disable a login wall for this feature. Open Technical site scan and choose a URL budget between 25 and 300. Start at 25 on shared hosting. Start a new crawl. WP-Cron processes one step at a time, normally at least 30 seconds apart. Refresh to see progress or use Process one step now sparingly. Inspect the sitemap report, HTTP responses, titles, descriptions, headings, canonical/robots directives, schema syntax, links and image ALT attributes. Export CSV before starting another crawl if you need the detailed results. Pause/resume when necessary. HTTP 429 pauses the crawler; investigate server load and retry policy before resuming. A new scan replaces the detailed report; ten completed summaries remain. Scope The crawler excludes external destinations, query-string URLs and JavaScript-generated content. It uses bounded requests, up to 1 MB response size, 8-second timeout, 15 sitemap files and 100 internal links captured per page. Robots restrictions and same-origin safeguards apply. A partial scan cannot prove that a site is healthy or that a page is an orphan. A flagged URL may be expected to redirect or return a particular status. Troubleshooting If the scan stalls, verify WordPress cron and the host's HTTP connectivity. Inspect the status and use the documented stale crawler lock reset after ten minutes only if a worker truly stopped. Do not repeatedly click manual processing. Validate important findings in a browser and Search Console before applying any fix."
+  },
+  {
+    "slug": "fixes",
+    "category": "Technical SEO",
+    "level": "Optimize",
+    "tabs": [
+      "crawler",
+      "audit"
+    ],
+    "title": "Interpret technical findings and fix them safely",
+    "text": "A technical report is a collection of observations, not a list of mandatory automatic changes. Prioritize the user's experience and intended search visibility. Finding Verify first Typical next action 404 linked from a live page Does the destination still exist or have a replacement? Correct the source link or add an appropriate redirect 500/503 Is the failure reproducible? Review host/PHP errors before editing SEO 403 Is access intentionally restricted? Keep protections; resolve unintended blocks with host Redirect chain What is the final preferred URL? Update internal links directly and simplify rules Noindex or canonical conflict Is exclusion or preferred URL intentional? Correct only unintended directives Duplicate title/description Do pages serve distinct intents? Write useful distinct metadata or review overlap Missing H1 or ALT Does template/context supply the meaning? Improve semantic structure or meaningful ALT Invalid JSON-LD Which component outputs it? Fix source syntax and verify markup Fix workflow Record the affected URL, source of evidence and intended behavior. Make a small change on staging, inspect rendered output, and rerun the relevant check. For redirects and indexing changes, maintain a rollback plan. Do not automatically redirect every 404 to the homepage or remove intentional noindex directives. Confirm the page remains usable. A 300-URL sample may miss other pages, and the stored-content audit can miss template-generated information."
+  },
+  {
+    "slug": "growth",
+    "category": "Automation",
+    "level": "Grow",
+    "tabs": [
+      "growth"
+    ],
+    "title": "Growth Engine: automate recommendations safely",
+    "text": "The engine starts paused with schedules off on a new configuration. Existing configurations may retain their schedules. It combines saved Search Console, competitor, strategy and completed crawl evidence into a prioritized queue. GA4 can refresh but does not currently create growth tasks. Start manually Open Growth engine and scan existing evidence. Review each task's reason, date, source, market and planning score. Dismiss irrelevant recommendations. For a writing task, provide editorial directions, confirm business relevance and explicitly approve the paid attempt. Optional automatic fal imagery is a separate cost and requires permission. The original published page is not overwritten. Enable automation deliberately After manual testing, save the growth settings with the required acknowledgement. Enable only the schedules you need: daily local scans, optional weekly Google rotation and weekly crawler, and optional execution of individually approved drafts. Start with one daily attempt; the plugin allows one to three. Resume the engine when ready. A reliable host cron is needed; WordPress scheduling is best-effort. Quality and limits Tasks depend on recent evidence (30 days for Google/strategy/crawl, 60 for competitor gaps). Approvals expire after seven days; source/configuration changes block execution. More than 500 inventory items can block new writing tasks. Up to 250 retained tasks and 1,000 archived keys; archive reviewed/dismissed/failed tasks to free active slots. No automatic publishing, paid competitor polling or automatic retries. A growth pause does not stop already dispatched work or independent draft/image/crawler queues. Review generated drafts in the editor and mark the task reviewed when finished. If a task gets stuck, inspect existing drafts and billing, then use the reconciliation workflow rather than submitting it again."
+  },
+  {
+    "slug": "cron",
+    "category": "Automation",
+    "level": "Create",
+    "tabs": [
+      "queue",
+      "settings"
+    ],
+    "title": "Draft scheduling, WP-Cron and emergency pause",
+    "text": "The Draft queue is independent of Growth engine. Schedule one draft or up to 30 topics with a spacing interval. Choose the site timezone, author and generation settings. Enable scheduling in Brand & settings only after testing. The legacy hourly WP-Cron processes one due draft per run, not one per browser click. Nothing publishes automatically. Reliable scheduling WordPress WP-Cron normally depends on visits. For low-traffic sites, work with the host to establish a normal server-triggered cron process. Confirm the scheduled hook runs and inspect Activity. Do not disable WP-Cron until a functioning replacement exists. Review host timeouts and avoid overlapping workers. A scheduled date is a target, not a guarantee of execution at the exact second. Pause every relevant system Pause Growth engine to prevent new growth operations. Disable legacy draft scheduling in Brand & settings. Disable paid generation in Brand & settings and review Models & budgets. Disable optional automatic images and manage existing remote image jobs independently. Pause Technical site scan if a crawl is in progress. Disable Agent gateway and revoke relevant keys when access is no longer authorized. A pause cannot recall a provider request already accepted. Check billing and Media Library before retrying. If a generation lock is stale after 20 minutes, inspect the site and provider status before using the supported reset. A stopped task may have already inserted a draft; reconcile interrupted growth attempts. Never repeatedly reset locks while a worker is active."
+  },
+  {
+    "slug": "gateway",
+    "category": "Agents and Cloud",
+    "level": "Configure",
+    "tabs": [
+      "agents"
+    ],
+    "title": "Connect an AI agent safely",
+    "text": "The Agent gateway is available through Expert or All tools. It is a scoped HTTPS REST API, not a WordPress administrator login. It is disabled by default. The local MCP bridge is separate software. A hosted remote MCP connector for Dots, Grok Bots and Claude Duet is not available in this release. Set up a key Confirm the canonical HTTPS REST base URL displayed by the plugin. Make sure the host forwards X-ContentLode-Key safely. Exclude the gateway namespace and equivalent rest_route requests from CDN/page caches. Set edge read-rate limits and redact credentials from logs. Create a separate expiring key for the agent, using only required scopes. Copy the secret once into the agent's protected secret store. Never place it in a URL, prompt or support ticket. Enable the gateway after confirming data-sharing authority. Test unauthorized, wrong-scope, revoked and cross-agent requests before adding confidential reports. Start with status and inventory. Grant reports/growth only to authorized agents; briefs scope allows submitting proposals for manual review, not paid execution. Scope reference Scope Access status Version, site status and estimated budget information inventory Sampled published non-password-protected posts/pages reports Saved Google, competitor and crawl data growth Saved growth task summaries briefs Own submissions and new editorial proposals Keys expire in 1–90 days, with up to 50 retained keys. Revoke compromised keys immediately. The plugin cannot detect every membership restriction, so audit the inventory on restricted sites. Gateway disable/revocation does not recall already disclosed data or stop in-flight requests. Agents cannot publish, delete, change settings or spend API credits through this gateway."
+  },
+  {
+    "slug": "api",
+    "category": "Agents and Cloud",
+    "level": "Configure",
+    "tabs": [
+      "agents"
+    ],
+    "title": "REST API and local MCP developer reference",
+    "text": "Base: https://YOUR-SITE/wp-json/contentlode/v1/ . Send X-ContentLode-Key on every request over HTTPS. Use JSON for POST. Default page 1 and limit 25; maximum page 100 and limit 50. Actual routes and key scopes must match the WordPress installation. Method Route Scope GET status status GET inventory inventory GET reports/{kind} reports GET growth growth GET briefs briefs POST briefs briefs Report kinds: totals, pages, previous, queries, pairs, ga4, competitors, competitor (requires report_id), crawl. Reports are cached samples, not live refresh requests. curl --fail-with-body -H \"X-ContentLode-Key: $CONTENTLODE_AGENT_KEY\" 'https://YOUR-SITE/wp-json/contentlode/v1/status' Example proposal body: {\"request_id\":\"ruth-site-0001\",\"topic\":\"How to choose an EV charger\",\"keyword\":\"EV charger installation\",\"brief\":\"Use verified service details and explain the decision factors.\",\"kind\":\"post\",\"words\":1200,\"source_post\":0} Request ID: 8–80 ASCII letters, digits, underscores or hyphens. Identical replay per key returns 200; a first submission returns 201; conflicting replay returns 409. Reuse the same ID and normalized payload after uncertain submission. Max 10 new submissions per key per rolling 24h, 250 retained inbox entries. Key rotation changes the idempotency namespace. The administrator reviews the inbox and opens the draft form; submitting a brief does not generate a draft. The separately distributed local MCP bridge uses Python 3.9+ and stdio, with a legacy initialization protocol. Set canonical REST base and scoped secret in the client environment. Use a compatible local client and inspect its configuration instructions. It is not a remote HTTP MCP server, OAuth service or verified Dots/Duet/Grok Bots connector. See the separate bridge README for exact configuration. Do not expose a local bridge directly to the internet."
+  },
+  {
+    "slug": "cloud",
+    "category": "Agents and Cloud",
+    "level": "Configure",
+    "tabs": [
+      "agents"
+    ],
+    "title": "Connect a website to ContentLode Cloud",
+    "text": "ContentLode works inside WordPress without a Cloud account. The separate ContentLode Cloud workspace is optional. It can display saved Search Console reports from a website you authorize. Connect a site Confirm that your site uses HTTPS and exclude the ContentLode REST routes from caching at your host and CDN. Open Agent Gateway. Enable access only after reviewing the permissions. Issue a dedicated expiring key for site status and saved reports only. Reports can contain sensitive business data. In your trusted Cloud workspace, register the website using the REST base shown in WordPress and the new key. Never email the key or include it in a support ticket. Verify site status. In WordPress, authorize Search Console and save both totals and queries for the correct property. In Cloud, select the website and sync the saved reports. What appears in Cloud Check the date and property before using a report. The ranking chart covers the first saved page of queries. Missing data can indicate an empty report or an expired key. Syncing reads saved information. It does not run paid keyword research. Revoke the key in WordPress to stop future access. Disable the gateway if no other clients use it. Review stored copies in Cloud separately."
+  },
+  {
+    "slug": "troubleshoot",
+    "category": "Support",
+    "level": "Configure",
+    "tabs": [
+      "logs"
+    ],
+    "title": "Troubleshoot common errors without making them worse",
+    "text": "Start with the version, screen, exact sanitized message, time of the error and whether you were making a paid request. Check Activity, API usage, WordPress Site Health and the provider dashboard. If the issue involves live SEO, check the actual HTML and cache state. Symptom Check ContentLode menu missing Plugin active, manage_options permission Fields overlap or sidebar feels cramped Latest version, browser zoom, hard refresh, admin asset cache AI route unavailable Credential saved, route selected, supported model and provider permissions HTTP 401/403 Provider authentication or authorization; Google scope/property; gateway key/scope HTTP 429 Provider quota, rate limit or host load; wait according to provider policy Budget reached Daily/monthly estimates, request limits, image limits, generation pause Draft not visible WordPress Drafts, Activity, source slug, provider response and ledger Image job uncertain Remote request ID, Media Library, provider billing and WP-Cron Google report empty Property, hostname, scopes, date window and provider response Turnkey Solution empty Required saved report missing, old, mismatched or no qualifying rows Native SEO not active Integration mode, known plugin conflict, theme hooks or cache Crawler stuck WP-Cron, host connectivity, robots and crawl lock Never blindly retry paid work A timeout can mean the provider accepted the request. A draft or attachment may already exist. Inspect actual outputs and billing first. Only reset a stale generation lock after 20 minutes if no worker is active; crawler reset has its own ten-minute threshold. A provider error does not automatically justify increasing all budgets. Support handoff Share the plugin version, WordPress/PHP version, screen, sanitized error and reproducible steps. Include a screenshot with keys, tokens, email addresses, sensitive queries and private business data redacted. Never send credentials, database dumps or full private content by default. Use a staging copy for reproducible tests."
+  },
+  {
+    "slug": "security",
+    "category": "Support",
+    "level": "Configure",
+    "tabs": [
+      "integrations",
+      "agents",
+      "settings"
+    ],
+    "title": "Security, privacy and credential management",
+    "text": "ContentLode direct secrets are encrypted using AES-256-GCM, with site-derived key material unless a separate key is configured. The encrypted store helps protect data at rest but is not protection against a compromised WordPress administrator or host. A blank secret input retains its stored value; removing saved ciphertext does not remove a wp-config constant. Protect credentials Use dedicated least-privilege provider keys. Keep WordPress, PHP and dependencies updated and protect administrator accounts with strong authentication. Protect backups and avoid exposing environment variables or config files. A WordPress salt change can invalidate encrypted credentials; plan re-entry or use a properly managed separate CONTENTLODE_ENCRYPTION_KEY of at least 32 random characters before storing secrets. Do not paste a real value into support instructions. Data sent outside WordPress Writing, expansion, metadata and image actions send relevant inputs to selected providers. Automatic provider fallback has been disabled. Existing direct AI keys remain encrypted and dormant for standard AI features; WordPress manages credentials. Only the separately authorized Perplexity research operation may use its legacy key. Google OAuth reads selected properties. DataForSEO receives keyword/domain queries. Pexels receives photo searches. AI advice sends question and approved limited context. External agents with reports scope may receive business-sensitive search data. Only submit information you are authorized to share; review provider terms and client agreements. If a credential leaks Pause generation and affected jobs, revoke or rotate the key at the provider, remove or update the local credential and inspect actual provider billing and activity. For agent keys, revoke in the gateway and disable if necessary. Review logs and caches for leakage. A local pause cannot undo prior disclosures or already accepted requests. Do not re-enable automation until access and billing have been checked."
+  },
+  {
+    "slug": "launch",
+    "category": "Support",
+    "level": "Start",
+    "tabs": [
+      "setup",
+      "logs"
+    ],
+    "title": "Website setup checklist and known limits",
+    "text": "Use this checklist before broad deployment. Local fixtures and simulated browser checks are helpful, but they do not establish production compatibility or security. Acceptance checks Install on staging, verify activation and the four experience levels, Help Center, onboarding and floating assistant. Run a free Doctor scan and a saved-report Bean. Confirm no new paid request. Connect a dedicated AI route and run one writing draft, metadata and image test under conservative limits. Review provider billing and test the zero-budget case. Test ALT, editing and rollback on a sample image. Inspect published content protection. Connect Google, refresh each desired report, verify property/host and compare the result with Google. Run a small competitor report and a 25-URL crawl. Verify findings manually. Validate SEO migration and actual frontend output if using standalone mode. Test schedule, pause, expired approvals, duplicate avoidance, and interruption handling. Do not test on a critical published page. Configure gateway cache isolation and rate limiting; test scopes, revocation and an editorial proposal on staging. Current limits The plugin is administrator-oriented, not a multi-tenant customer portal. It is draft-first, not autonomous publication. Crawls and reports are bounded, stored-body audits miss some dynamic content, and scoring is heuristic. No verified AI search visibility tracking, commercial licensing/billing or remote MCP connector is included. The documentation update does not deploy the separate SaaS, change any settings or perform live paid requests. Record acceptance outcomes for your actual hosting environment and repeat after important changes. Release policy Do not call a feature production-ready merely because it appears in the interface. Confirm real permissions, costs, actual results and recovery steps. Report issues with sanitized evidence. Keep a known-good ZIP and database backup before every upgrade."
+  },
+  {
+    "slug": "glossary",
+    "category": "Support",
+    "level": "Start",
+    "tabs": [
+      "help"
+    ],
+    "title": "SEO and AI terms in plain English",
+    "text": "Term Meaning SEO Helping search engines discover and understand useful website content AIO / GEO Editorial practices intended to improve clarity for AI answer systems; no visibility guarantee Keyword A search phrase or topic customers use Search intent The actual need behind a search H1 / H2 / H3 Main page heading and nested section headings Meta title / description Suggested title and summary for search appearance; engines may rewrite them Canonical Preferred URL signal Noindex Directive asking supporting search engines not to index content Sitemap List of URLs intended for discovery Robots.txt Rules governing crawler access, not a privacy system 301 / 302 Permanent / temporary redirects Schema / JSON-LD Machine-readable structured data CTR Clicks divided by impressions Average position Aggregate observed search position, not a fixed rank Cannibalization Potential overlap between pages targeting a similar need Orphan page Page with no observed incoming links in a defined scan API Interface allowing software to communicate with another service BYOK Bring your own provider API key and account MCP Protocol for connecting compatible AI clients to tools WP-Cron WordPress task scheduling mechanism Draft Unpublished post or page awaiting review Allowance ContentLode estimated spend accounting, not a provider hard cap How to use these terms Start with the business problem. If a page loses traffic, investigate the actual search and technical data rather than chasing a score. If you want new customers, choose a useful service page or customer question. Use Turnkey Solutions to navigate unfamiliar tools and this glossary to decode technical labels. The most important distinctions are between an observation and a diagnosis, an estimated allowance and a bill, and a draft and a published page."
+  }
+]

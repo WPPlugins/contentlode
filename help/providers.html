@@ -1,0 +1,62 @@
+<p>Go to <strong>ContentLode → All tools → AI connections</strong>. You need only one working writing route to start. The native WordPress connector uses the site's configured AI client and provider; named routes use an exact model and WordPress-managed connector after your explicit confirmation. Old direct AI credentials are retained but not sent or transferred.</p>
+<table>
+<thead>
+<tr>
+  <th>Provider</th>
+  <th>Supported use</th>
+  <th>Credential starting point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>OpenAI</td>
+  <td>Text, image generation, vision ALT through WordPress</td>
+  <td><a href="https://platform.openai.com/api-keys">https://platform.openai.com/api-keys</a></td>
+</tr>
+<tr>
+  <td>Anthropic</td>
+  <td>Text via installed WordPress connector, when supported</td>
+  <td><a href="https://console.anthropic.com/">https://console.anthropic.com/</a></td>
+</tr>
+<tr>
+  <td>Gemini</td>
+  <td>Text via installed WordPress connector, when supported</td>
+  <td><a href="https://aistudio.google.com/">https://aistudio.google.com/</a></td>
+</tr>
+<tr>
+  <td>xAI Grok</td>
+  <td>Text via installed WordPress connector, when supported</td>
+  <td><a href="https://console.x.ai/">https://console.x.ai/</a></td>
+</tr>
+<tr>
+  <td>Perplexity</td>
+  <td>Text via installed WordPress connector; separate optional Agent API source research</td>
+  <td><a href="https://www.perplexity.ai/">https://www.perplexity.ai/</a></td>
+</tr>
+<tr>
+  <td>fal.ai</td>
+  <td>Queued image generation/editing</td>
+  <td><a href="https://fal.ai/dashboard/keys">https://fal.ai/dashboard/keys</a></td>
+</tr>
+<tr>
+  <td>Pexels</td>
+  <td>Stock-photo search</td>
+  <td><a href="https://www.pexels.com/api/">https://www.pexels.com/api/</a></td>
+</tr>
+<tr>
+  <td>DataForSEO</td>
+  <td>Keyword and competitor research</td>
+  <td><a href="https://app.dataforseo.com/">https://app.dataforseo.com/</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Setup</h3>
+<ol>
+<li>Create a dedicated provider project/key with the relevant permission and billing enabled if required. A consumer chat subscription does not generally establish API access.</li>
+<li>Set up writing and image generation through WordPress Settings → Connectors. Confirm a named connector and model in ContentLode before generation resumes. DataForSEO uses its own API login and password; separate Perplexity source research requires explicit authorization.</li>
+<li>Optionally refresh model metadata through the configured WordPress connector; availability depends on the installed connector and model. The separate Perplexity Agent API research model does not choose your writing provider.</li>
+<li>Open Models &amp; budgets, select the writing and metadata route, and set conservative limits. Automatic provider fallback is disabled; deliberately choose a different route if needed. Run one explicitly paid connection test and inspect API usage and the provider dashboard.</li>
+</ol>
+<p>A blank secret field normally retains the stored value. Removing the saved credential does not remove a wp-config constant. Never paste keys into a brief, support ticket, Turnkey Solutions conversation or shared screenshot. Model availability and prices can change; consult the provider's own dashboard.</p>
+
+<h3>DataForSEO signup and API access</h3><p>DataForSEO is an optional, separately billed research provider. New customers may create an account on the provider website. See the <a href="https://contentlode.com/ai-provider-integrations/">ContentLode provider setup guide</a> for setup information. Retrieve the API login and password in your DataForSEO dashboard and enter them in AI connections. No signup or paid request happens automatically.</p>

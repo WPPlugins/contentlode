@@ -1,0 +1,1591 @@
+.clode {
+    --navy: #101f30;
+    --gold: #d3ad6a;
+    --border: #dce3e9;
+    max-width: 1250px;
+    margin: 24px 24px 0 0;
+    color: #172a3d
+}
+
+.clode-hero {
+    background: var(--navy);
+    color: #fff;
+    padding: 30px 32px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px
+}
+
+.clode-hero h1 {
+    font-size: 39px;
+    color: white;
+    font-weight: 750;
+    letter-spacing: -1.5px;
+    margin: 8px 0
+}
+
+.clode-hero h1 span {
+    color: var(--gold)
+}
+
+.clode-hero p {
+    color: #cbd5df;
+    margin: 6px 0 0
+}
+
+.clode-brand,
+.clode-ver {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 1.3px;
+    font-weight: 600
+}
+
+.clode-ver {
+    white-space: nowrap
+}
+
+.clode-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 15px 0
+}
+
+.clode-nav a {
+    padding: 10px 13px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #33465b
+}
+
+.clode-nav a.active {
+    background: #dce6ef;
+    color: #142a41
+}
+
+.clode-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px
+}
+
+.clode-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px
+}
+
+.clode-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    margin: 0 0 15px;
+    min-width: 0
+}
+
+.clode-card h2 {
+    font-size: 21px;
+    margin: 0 0 10px;
+    color: #172a3d
+}
+
+.clode-grid .clode-card h2 {
+    font-size: 27px;
+    margin: 10px 0 0
+}
+
+.clode-card small,
+.clode-footer,
+.clode-field small {
+    color: #5d6c7b
+}
+
+.clode-card p {
+    line-height: 1.6
+}
+
+.clode-form {
+    margin-top: 16px
+}
+
+.clode-field {
+    display: block;
+    margin: 0 0 15px
+}
+
+.clode-field span {
+    display: block;
+    margin: 0 0 6px;
+    font-weight: 600
+}
+
+.clode-field input,
+.clode-field textarea,
+.clode-field select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    border-color: #b6c3d0;
+    border-radius: 6px;
+    padding: 7px 9px
+}
+
+.clode-field small {
+    display: block;
+    margin-top: 5px
+}
+
+.clode .button-primary {
+    background: #172c44;
+    border-color: #172c44;
+    padding: 4px 16px
+}
+
+.clode-job {
+    border-top: 1px solid var(--border);
+    padding: 12px 0
+}
+
+.clode-job .clode-form {
+    margin: 5px 0
+}
+
+.clode-footer {
+    font-size: 12px;
+    margin: 15px 0
+}
+
+.clode table {
+    margin-top: 15px
+}
+
+@media(max-width:850px) {
+
+    .clode-grid,
+    .clode-two {
+        grid-template-columns: 1fr
+    }
+
+    .clode-hero {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .clode {
+        margin-right: 10px
+    }
+
+    .clode-card {
+        padding: 16px
+    }
+}
+
+.clode-provider-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px
+}
+
+.clode-status {
+    font-size: 11px;
+    white-space: nowrap;
+    border: 1px solid #dce3e9;
+    border-radius: 20px;
+    padding: 4px 9px;
+    color: #5d6c7b
+}
+
+.clode-status.ready {
+    background: #e7f5ed;
+    color: #17663a;
+    border-color: #b8d9c6
+}
+
+.clode-scroll {
+    overflow: auto
+}
+
+.clode-scroll table {
+    min-width: 650px
+}
+
+.clode-provider-head h2 {
+    margin: 0
+}
+
+.clode-nav a:hover {
+    background: #e4eaf0
+}
+
+.clode .button:focus-visible,
+.clode-nav a:focus-visible {
+    outline: 2px solid #a77e36;
+    outline-offset: 3px
+}
+
+/* V0.12: scoped progressive-disclosure workspace. */
+.clode-app {
+    --navy: #121a30;
+    --violet: #5946c8;
+    --border: #e0e4ed;
+    --muted: #5f6a7d;
+    max-width: 1600px;
+    color: #192239;
+    margin: 20px 20px 0 0;
+    font-size: 14px;
+    line-height: 1.5
+}
+
+.clode-app * {
+    box-sizing: border-box
+}
+
+.clode-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #121a30;
+    color: #fff;
+    padding: 19px 25px;
+    border-radius: 12px 12px 0 0
+}
+
+.clode-top .clode-brand {
+    color: #c2b9ff;
+    font-size: 10px;
+    letter-spacing: 1.2px
+}
+
+.clode-wordmark {
+    font-size: 33px;
+    font-weight: 750;
+    letter-spacing: -1.8px;
+    line-height: 1.1
+}
+
+.clode-wordmark span {
+    color: #afa0ff
+}
+
+.clode-top-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap
+}
+
+.clode-top-right .clode-ver {
+    color: #b9c3d5;
+    letter-spacing: .3px
+}
+
+.clode-top-right .clode-form {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.ux-mode-label {
+    font-size: 12px;
+    color: #e1dfff
+}
+
+.clode-top select {
+    min-height: 34px;
+    max-width: 150px
+}
+
+.clode-layout {
+    display: grid;
+    grid-template-columns: 212px minmax(0, 1fr);
+    border: 1px solid var(--border);
+    border-top: 0;
+    background: #f6f7fb;
+    border-radius: 0 0 12px 12px;
+    min-height: 680px
+}
+
+.clode-sidebar {
+    background: #fff;
+    border-right: 1px solid var(--border);
+    padding: 15px 12px;
+    border-radius: 0 0 0 12px
+}
+
+.clode-app .clode-nav {
+    display: block;
+    padding: 0
+}
+
+.clode-nav details {
+    padding: 5px 0 10px;
+    border-bottom: 1px solid #eef0f5;
+    margin-bottom: 6px
+}
+
+.clode-nav summary {
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #566175;
+    padding: 9px 8px;
+    list-style-position: inside
+}
+
+.clode-app .clode-nav a {
+    display: block;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 9px 12px;
+    margin: 2px 0;
+    border-radius: 7px;
+    color: #334158
+}
+
+.clode-app .clode-nav a.active {
+    background: #efecff;
+    color: #4633ad;
+    font-weight: 700;
+    box-shadow: inset 3px 0 #5946c8
+}
+
+.clode-app .clode-nav a:hover {
+    background: #f0eff8
+}
+
+.ux-sidebar-note {
+    padding: 14px 9px;
+    font-size: 12px;
+    color: #657185;
+    line-height: 1.6
+}
+
+.clode-main {
+    min-width: 0;
+    padding: 25px;
+    overflow-wrap: anywhere
+}
+
+.ux-page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 20px
+}
+
+.ux-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    font-weight: 750;
+    color: #6755bf
+}
+
+.ux-page-head h1 {
+    font-size: 29px;
+    letter-spacing: -.6px;
+    line-height: 1.2;
+    margin: 4px 0;
+    color: #172039;
+    font-weight: 700
+}
+
+.clode-app .clode-card {
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #19223906;
+    overflow-x: auto
+}
+
+.clode-app .clode-card h2 {
+    font-size: 18px;
+    line-height: 1.35;
+    letter-spacing: -.15px
+}
+
+.clode-app .clode-card p {
+    font-size: 13px;
+    color: #505d72
+}
+
+.clode-app .clode-grid .clode-card h2 {
+    font-size: 22px
+}
+
+.clode-app .clode-field input,
+.clode-app .clode-field textarea,
+.clode-app .clode-field select {
+    border-color: #cbd2df;
+    border-radius: 7px;
+    min-height: 39px;
+    background: white
+}
+
+.clode-app .button {
+    border-radius: 7px;
+    min-height: 34px;
+    padding: 3px 13px;
+    white-space: normal;
+    line-height: 1.6
+}
+
+.clode-app .button-primary {
+    background: #5946c8;
+    border-color: #5946c8;
+    color: #fff
+}
+
+.clode-app .button-primary:hover {
+    background: #4736ac;
+    border-color: #4736ac
+}
+
+.clode-app .button:focus-visible,
+.clode-app a:focus-visible,
+.clode-app summary:focus-visible {
+    outline: 2px solid #5946c8;
+    outline-offset: 3px
+}
+
+.ux-welcome {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid #5946c8;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 16px
+}
+
+.ux-welcome h2 {
+    font-size: 30px;
+    letter-spacing: -.9px;
+    line-height: 1.2;
+    color: #172039;
+    margin: 8px 0
+}
+
+.ux-welcome p {
+    color: #5f6a7d;
+    font-size: 14px;
+    margin: 10px 0 18px
+}
+
+.ux-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap
+}
+
+.ux-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0 0 24px
+}
+
+.ux-kpi {
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    min-width: 0
+}
+
+.ux-kpi small {
+    display: block;
+    color: #637084;
+    font-size: 11px;
+    margin-bottom: 7px
+}
+
+.ux-kpi strong {
+    font-size: 16px;
+    line-height: 1.35;
+    display: block;
+    color: #1b2540
+}
+
+.ux-section-title {
+    margin: 24px 0 13px
+}
+
+.ux-section-title h2 {
+    font-size: 22px;
+    margin: 0 0 4px;
+    color: #182039
+}
+
+.ux-section-title p {
+    color: #596579;
+    margin: 0
+}
+
+.ux-beans {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 0 20px
+}
+
+.ux-bean {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    text-decoration: none;
+    color: #192239;
+    min-width: 0;
+    transition: border-color .15s, box-shadow .15s
+}
+
+.ux-bean:hover {
+    color: #192239;
+    border-color: #9384ea;
+    box-shadow: 0 4px 12px #5946c812
+}
+
+.ux-bean-number {
+    font-size: 12px;
+    font-weight: 750;
+    background: #f0edff;
+    color: #5542be;
+    align-self: flex-start;
+    padding: 5px 9px;
+    border-radius: 6px
+}
+
+.ux-bean h3 {
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 12px 0 5px;
+    color: #172039
+}
+
+.ux-bean p {
+    color: #5b677a;
+    font-size: 13px;
+    margin: 0 0 15px;
+    line-height: 1.5
+}
+
+.ux-bean-bottom {
+    margin-top: auto;
+    border-top: 1px solid #edf0f5;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    font-size: 11px;
+    color: #5542be;
+    font-weight: 600
+}
+
+.ux-bean-bottom span {
+    font-size: 17px
+}
+
+.ux-step {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px
+}
+
+.ux-step .button {
+    flex-shrink: 0
+}
+
+.ux-step p {
+    margin: 0
+}
+
+.ux-task {
+    max-width: 900px
+}
+
+.ux-task .ux-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.ux-finding {
+    border-top: 1px solid var(--border);
+    padding: 12px 0
+}
+
+.ux-finding p {
+    margin: 4px 0
+}
+
+.clode-app .widefat {
+    border: 1px solid var(--border);
+    box-shadow: none
+}
+
+.clode-app .widefat th {
+    font-weight: 650;
+    color: #334158;
+    background: #f4f5fa
+}
+
+.clode-app .widefat td,
+.clode-app .widefat th {
+    padding: 10px;
+    overflow-wrap: anywhere
+}
+
+.clode-app .clode-scroll {
+    max-width: 100%;
+    overflow-x: auto
+}
+
+.clode-app .clode-provider-head {
+    flex-wrap: wrap
+}
+
+.clode-app .notice.inline {
+    margin: 0 0 16px;
+    padding: 8px 12px
+}
+
+.clode-app .clode-footer {
+    margin-top: 24px;
+    color: #657185
+}
+
+.clode-app .clode-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.clode-app .clode-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+@media(max-width:1200px) {
+    .ux-beans {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .ux-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .clode-app .clode-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:950px) {
+    .clode-layout {
+        grid-template-columns: 175px minmax(0, 1fr)
+    }
+
+    .clode-main {
+        padding: 16px
+    }
+
+    .clode-app .clode-two {
+        grid-template-columns: 1fr
+    }
+
+    .clode-top {
+        flex-wrap: wrap
+    }
+
+    .ux-step {
+        align-items: flex-start;
+        flex-direction: column
+    }
+}
+
+@media(max-width:650px) {
+    .clode-app {
+        margin: 10px 10px 0 0
+    }
+
+    .clode-layout {
+        display: block
+    }
+
+    .clode-sidebar {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+        border-radius: 0;
+        padding: 10px
+    }
+
+    .clode-app .clode-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 10px
+    }
+
+    .clode-nav details {
+        margin: 0;
+        padding: 0 0 4px
+    }
+
+    .ux-sidebar-note {
+        display: none
+    }
+
+    .clode-main {
+        padding: 12px
+    }
+
+    .clode-top {
+        padding: 16px
+    }
+
+    .clode-top-right {
+        gap: 8px
+    }
+
+    .clode-top-right .clode-form {
+        flex-wrap: wrap
+    }
+
+    .ux-beans {
+        grid-template-columns: 1fr
+    }
+
+    .clode-app .clode-grid {
+        grid-template-columns: 1fr
+    }
+
+    .ux-welcome {
+        padding: 18px
+    }
+
+    .ux-welcome h2 {
+        font-size: 24px
+    }
+
+    .clode-app .clode-card {
+        padding: 15px
+    }
+
+    .ux-kpi {
+        padding: 12px
+    }
+
+    .ux-page-head h1 {
+        font-size: 25px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .ux-bean {
+        transition: none
+    }
+}
+
+/* Outcome groups keep the beginner catalog scannable. */
+.clode-app .ux-bean-group {
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #5f6a7d;
+    margin: 20px 0 9px
+}
+
+.clode-app .ux-bean-number {
+    font-size: 11px;
+    letter-spacing: .03em
+}
+
+.clode-app .ux-task .clode-form {
+    max-width: 660px
+}
+
+.clode-app .ux-task .ux-finding strong {
+    font-size: 15px
+}
+
+.clode-app .ux-task .ux-finding a {
+    font-weight: 600
+}
+
+.clode-app .ux-task .clode-field textarea {
+    min-height: 110px
+}
+
+.clode-app .ux-task .clode-field select {
+    min-height: 42px
+}
+
+.clode-app .ux-task .button-primary {
+    min-height: 38px
+}
+
+/* 0.13.4: shared workspace rhythm, sized to actual available space (not viewport). */
+.clode-app {
+    --space-1: 8px;
+    --space-2: 12px;
+    --space-3: 16px;
+    --space-4: 24px;
+    --space-5: 32px;
+    --violet: #5946c8;
+    line-height: 1.55
+}
+
+.clode-app .clode-main {
+    container-name: clode-workspace;
+    container-type: inline-size;
+    padding: clamp(16px, 2.5vw, 32px);
+    padding-bottom: 90px;
+    overflow-wrap: break-word
+}
+
+.clode-app .ux-page-head {
+    margin: 0 0 26px;
+    gap: 16px;
+    flex-wrap: wrap
+}
+
+.clode-app .clode-card {
+    padding: 24px;
+    margin: 0 0 20px;
+    min-width: 0;
+    align-self: start;
+    overflow-wrap: break-word
+}
+
+.clode-app .clode-card h2 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 0 0 12px
+}
+
+.clode-app .clode-card h3 {
+    font-size: 16px;
+    line-height: 1.45;
+    margin: 24px 0 10px
+}
+
+.clode-app .clode-card p {
+    line-height: 1.65;
+    margin: 0 0 14px
+}
+
+.clode-app .clode-card p:last-child {
+    margin-bottom: 0
+}
+
+.clode-app .clode-two,
+.clode-app .clode-grid {
+    gap: 20px;
+    align-items: start;
+    margin-bottom: 20px
+}
+
+.clode-app .clode-two>.clode-card,
+.clode-app .clode-grid>.clode-card {
+    margin: 0
+}
+
+.clode-app .clode-main .clode-form {
+    margin: 20px 0 0;
+    min-width: 0
+}
+
+.clode-app .clode-main .clode-form+.clode-form {
+    margin-top: 12px
+}
+
+.clode-app .clode-main .clode-field {
+    display: block;
+    margin: 0 0 20px;
+    min-width: 0;
+    line-height: 1.5
+}
+
+.clode-app .clode-main .clode-field>span {
+    display: block;
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 650;
+    color: #25334a
+}
+
+.clode-app .clode-main .clode-field>small {
+    font-size: 12px;
+    line-height: 1.55;
+    margin: 7px 0 0;
+    color: #596579
+}
+
+.clode-app .clode-main .clode-field :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select, textarea) {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 9px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+    border-color: #bcc7d6
+}
+
+.clode-app .clode-main .clode-field select {
+    padding-right: 30px
+}
+
+.clode-app .clode-main .clode-field textarea {
+    min-height: 116px;
+    resize: vertical
+}
+
+.clode-app .clode-main :is(input[type=checkbox], input[type=radio]) {
+    width: 16px;
+    min-width: 16px;
+    height: 16px;
+    min-height: 16px;
+    padding: 0;
+    margin: 0 7px 0 0;
+    vertical-align: middle;
+    flex: none
+}
+
+.clode-app .clode-main form label:not(.clode-field):has(>input:is([type=checkbox], [type=radio])) {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 6px;
+    line-height: 1.6;
+    padding: 4px 0;
+    max-width: 100%
+}
+
+.clode-app .clode-main form label:not(.clode-field):has(>input:is([type=checkbox], [type=radio])) input {
+    margin-top: 4px;
+    margin-right: 0
+}
+
+.clode-app .clode-main form:not(.clode-form):not(.cc-form) {
+    margin: 12px 0
+}
+
+.clode-app .clode-main .button {
+    min-height: 38px;
+    max-width: 100%;
+    padding: 7px 14px;
+    line-height: 1.45;
+    white-space: normal;
+    overflow-wrap: break-word;
+    text-align: center;
+    vertical-align: middle
+}
+
+.clode-app .clode-main .clode-submit {
+    margin: 2px 0 0
+}
+
+.clode-app .clode-main p>.button {
+    margin: 0 6px 8px 0
+}
+
+.clode-app .clode-main .clode-form:is(.clode-op-provider_models, .clode-op-provider_test, .clode-op-provider_clear) .clode-submit {
+    background: #fff;
+    color: #4633ad;
+    border-color: #c4bceb;
+    box-shadow: none
+}
+
+.clode-app .clode-main .clode-op-provider_clear .clode-submit {
+    color: #9b243b;
+    border-color: #e6bcc4
+}
+
+.clode-app .clode-main .clode-form:is(.clode-op-provider_models, .clode-op-provider_test, .clode-op-provider_clear) .clode-submit:hover {
+    background: #f5f3ff
+}
+
+.clode-app .clode-main .clode-provider-head {
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 12px
+}
+
+.clode-app .clode-main .clode-provider-head h2 {
+    margin: 0
+}
+
+.clode-app .clode-status {
+    white-space: normal;
+    max-width: 100%;
+    line-height: 1.4
+}
+
+.clode-app .clode-main .clode-scroll {
+    overflow-x: auto;
+    max-width: 100%;
+    margin: 16px 0 4px;
+    overscroll-behavior-inline: contain
+}
+
+.clode-app .clode-main .clode-scroll table {
+    margin: 0;
+    min-width: 650px
+}
+
+.clode-app .clode-main .widefat {
+    table-layout: auto;
+    border-collapse: separate;
+    border-spacing: 0
+}
+
+.clode-app .clode-main .widefat :is(td, th) {
+    padding: 12px 14px;
+    line-height: 1.55;
+    vertical-align: top;
+    overflow-wrap: anywhere
+}
+
+.clode-app .clode-main .widefat td .button {
+    margin: 3px 0
+}
+
+.clode-app .clode-main .widefat td .clode-form {
+    margin: 6px 0
+}
+
+.clode-app .clode-main :is(pre, code) {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    max-width: 100%
+}
+
+.clode-app .clode-main pre {
+    padding: 16px;
+    background: #f6f7fb;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: auto
+}
+
+.clode-app .ux-beans {
+    gap: 16px
+}
+
+.clode-app .ux-bean {
+    padding: 20px
+}
+
+.clode-app .ux-kpis {
+    gap: 14px
+}
+
+.clode-app .ux-kpi {
+    padding: 18px
+}
+
+.clode-app .ux-step {
+    gap: 20px
+}
+
+.clode-app .ux-step p {
+    margin: 0
+}
+
+.clode-app .ux-task .clode-form {
+    max-width: 720px
+}
+
+@container clode-workspace (max-width: 900px) {
+    .clode-app .clode-main .clode-two {
+        grid-template-columns: minmax(0, 1fr)
+    }
+
+    .clode-app .clode-main .clode-grid,
+    .clode-app .clode-main .ux-beans {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@container clode-workspace (max-width: 540px) {
+
+    .clode-app .clode-main .clode-grid,
+    .clode-app .clode-main .ux-beans,
+    .clode-app .clode-main .ux-kpis {
+        grid-template-columns: minmax(0, 1fr)
+    }
+
+    .clode-app .clode-main .clode-card {
+        padding: 16px
+    }
+
+    .clode-app .clode-main .ux-step {
+        flex-direction: column;
+        align-items: flex-start
+    }
+
+    .clode-app .clode-main .ux-page-head h1 {
+        font-size: 24px
+    }
+
+    .clode-app .clode-main .clode-form>.clode-submit {
+        max-width: 100%
+    }
+}
+
+@media(max-width:782px) {
+    .clode-app .clode-main {
+        padding: 14px 14px 90px
+    }
+
+    .clode-app .clode-main .clode-field :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select, textarea) {
+        font-size: 16px
+    }
+
+    .clode-app .clode-main :is(input[type=checkbox], input[type=radio]) {
+        width: 20px;
+        min-width: 20px;
+        height: 20px;
+        min-height: 20px
+    }
+
+    .clode-app .clode-main .button {
+        min-height: 44px
+    }
+}
+
+/* Local help center — no changes to operational forms. */
+.clode .clode-help-context {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin: 0 0 20px;
+    padding: 12px 16px;
+    border: 1px solid #e0ddec;
+    border-radius: 10px;
+    background: #f8f7ff;
+    font-size: 13px;
+    line-height: 1.5
+}
+
+.clode .clode-help-context span {
+    font-weight: 700;
+    color: #42405a
+}
+
+.clode .clode-help-context a,
+.clode .clode-help-links a {
+    color: #5141bc;
+    text-decoration: underline;
+    text-underline-offset: 3px
+}
+
+.clode .clode-help-hero {
+    padding: 28px
+}
+
+.clode .clode-help-search {
+    max-width: 720px;
+    margin-top: 20px
+}
+
+.clode .clode-help-search label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px
+}
+
+.clode .clode-help-search>div {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center
+}
+
+.clode .clode-help-search input {
+    flex: 1 1 230px;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 44px
+}
+
+.clode .clode-help-meta {
+    color: #666d82;
+    font-size: 13px;
+    margin-top: 14px
+}
+
+.clode .clode-help-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+    gap: 20px
+}
+
+.clode .clode-help-grid .clode-card {
+    margin: 0
+}
+
+.clode .clode-help-links {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0
+}
+
+.clode .clode-help-links li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e8e8ef;
+    line-height: 1.5
+}
+
+.clode .clode-help-article {
+    padding: clamp(18px, 3vw, 38px);
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    min-width: 0
+}
+
+.clode .clode-help-article p,
+.clode .clode-help-article li {
+    max-width: 84ch;
+    font-size: 15px;
+    line-height: 1.7
+}
+
+.clode .clode-help-article h2 {
+    margin-top: 25px;
+    line-height: 1.3
+}
+
+.clode .clode-help-article h3 {
+    margin-top: 22px
+}
+
+.clode .clode-help-article ol,
+.clode .clode-help-article ul {
+    padding-left: 24px
+}
+
+.clode .clode-help-article ul {
+    list-style: disc
+}
+
+.clode .clode-help-article ol {
+    list-style: decimal
+}
+
+.clode .clode-help-article li {
+    margin-bottom: 8px
+}
+
+.clode .clode-help-article table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse
+}
+
+.clode .clode-help-article td,
+.clode .clode-help-article th {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7ef;
+    text-align: left;
+    vertical-align: top
+}
+
+.clode .clode-help-article th {
+    background: #f0edff
+}
+
+.clode .clode-help-article pre {
+    white-space: pre;
+    overflow: auto;
+    background: #121a30;
+    color: #fff;
+    padding: 16px;
+    border-radius: 8px
+}
+
+.clode .clode-help-article pre code {
+    background: transparent;
+    color: inherit
+}
+
+.clode .clode-help-tool-links {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e7ef
+}
+
+.clode .clode-help-tool-links .button {
+    margin: 4px 6px 4px 0
+}
+
+/* Owner task list and provider summaries */
+.clode-app .clode-main .cl-choice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border: 1px solid #d4dce8;
+    border-radius: 12px;
+    padding: 19px;
+    margin-top: 12px;
+    text-decoration: none;
+    background: #fff;
+    color: #182a43
+}
+
+.clode-app .cl-choice strong {
+    font-size: 17px;
+    line-height: 1.4
+}
+
+.clode-app .cl-choice small,
+.clode-app .cl-service summary small {
+    display: block;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #526079;
+    margin-top: 4px
+}
+
+.clode-app .cl-choice>span {
+    color: #463fbc;
+    font-size: 13px;
+    font-weight: 600;
+    flex: none
+}
+
+.clode-app .clode-main .cl-choice:is(:hover, :focus-visible) {
+    background: #f5f6ff;
+    border-color: #6458cc
+}
+
+.clode-app .cl-extra {
+    margin: 12px 0 18px
+}
+
+.clode-app .cl-extra>summary,
+.clode-app .cl-service>summary {
+    cursor: pointer;
+    color: #253956;
+    line-height: 1.55;
+    font-size: 14px;
+    font-weight: 600
+}
+
+.clode-app .cl-extra[open]>summary,
+.clode-app .cl-service[open]>summary {
+    margin-bottom: 16px
+}
+
+.clode-app .clode-main .cl-service {
+    padding: 16px 20px;
+    margin-bottom: 10px
+}
+
+.clode-app .cl-service>summary {
+    font-size: 17px
+}
+
+.clode-app .cl-service summary .clode-status {
+    float: right;
+    margin-left: 8px
+}
+
+.clode-app .cl-service summary small {
+    clear: both
+}
+
+.clode-app .cl-service .clode-op-provider_clear .button {
+    color: #992921 !important;
+    border: 1px solid #daacac !important;
+    background: #fff !important;
+    box-shadow: none !important
+}
+
+.clode-app .clode-nav>a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px
+}
+
+@media(max-width:700px) {
+    .clode-app .clode-main .cl-choice {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+        padding: 14px
+    }
+
+    .clode-app .cl-service summary .clode-status {
+        float: none;
+        display: inline-block
+    }
+
+    .clode-app .clode-main .cl-service {
+        padding: 14px
+    }
+}
+
+.clode-app.cl-simple #cc-launch {
+    position: static;
+    display: inline-flex;
+    margin: 15px 0;
+    max-width: 100%
+}
+
+.clode-app.cl-simple .ux-page-head .ux-eyebrow,
+.clode-app.cl-simple .ux-sidebar-note {
+    display: none
+}
+
+.clode-app.cl-simple .cl-more {
+    grid-column: 1/-1
+}
+
+.clode-app.cl-simple .cl-more summary {
+    font-size: 13px;
+    text-transform: none;
+    letter-spacing: normal
+}
+
+.clode-app.cl-simple .clode-main .cl-start h2 {
+    font-size: clamp(19px, 2.1vw, 26px);
+    line-height: 1.3
+}
+
+/* Keep the dashboard actions independent of WordPress button padding. */
+.clode-app .ux-welcome {
+    container-type: inline-size
+}
+
+.clode-app .ux-welcome .ux-actions {
+    align-items: center;
+    gap: 12px
+}
+
+.clode-app .ux-welcome .ux-actions>:is(.clode-wiz-launch, .cl-home-link) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+    margin: 0;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.clode-app .ux-welcome .ux-actions>.clode-wiz-launch {
+    padding: 12px 20px
+}
+
+.clode-app .ux-welcome .cl-home-link {
+    border: 1px solid #d2cbf9;
+    background: #f0edff;
+    color: #4938ae;
+    box-shadow: 0 2px 4px #30235a0a
+}
+
+.clode-app .ux-welcome .cl-home-link svg {
+    flex: none
+}
+
+.clode-app .ux-welcome .cl-setup {
+    background: #fff;
+    color: #33415a;
+    border-color: #cbd3df
+}
+
+.clode-app .ux-welcome .cl-home-link:hover {
+    background: #e7e2ff;
+    border-color: #9689ed;
+    color: #392897
+}
+
+.clode-app .ux-welcome .cl-home-link:focus-visible {
+    outline: 3px solid #7966ed;
+    outline-offset: 3px
+}
+
+@container (max-width:650px) {
+    .clode-app .ux-welcome .ux-actions>* {
+        width: 100%
+    }
+}
+
+@media (max-width:680px) {
+    .clode-app .ux-welcome .ux-actions>* {
+        width: 100%
+    }
+}
+
+@container (max-width:250px) {
+    .clode-app .ux-welcome .ux-actions>.cl-home-link {
+        font-size: 13px;
+        padding-inline: 6px;
+        gap: 5px
+    }
+}
+
+.clode-app .cl-figures,
+.clode-app .cl-result {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+    margin: 18px 0
+}
+
+.clode-app .cl-figures div {
+    background: #f5f4fe;
+    padding: 16px;
+    border-radius: 12px
+}
+
+.clode-app .cl-figures strong {
+    display: block;
+    color: #4839ab;
+    font-size: 23px
+}
+
+.clode-app .cl-result {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+    padding: 18px 0;
+    border-top: 1px solid #e3e5ee;
+    overflow-wrap: anywhere
+}
+
+.clode-app .cl-result h3 {
+    margin: 5px 0
+}
+
+.clode-app .cl-terms {
+    max-height: 180px;
+    overflow: auto;
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+    padding: 10px
+}
+
+.clode-app .clode-op-opp_preview select {
+    max-width: 100%;
+    min-width: 0
+}
